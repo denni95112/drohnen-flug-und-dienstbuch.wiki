@@ -36,6 +36,7 @@ Die Datei wird verschlüsselt gespeichert und steht allen Nutzern zur Verfügung
 
 ---
 
-## Screenshots
+## Screensh
+<img width="1601" height="1047" alt="Screenshot From 2026-02-05 17-34-23" src="https://github.com/user-attachments/assets/a4656725-980b-465a-ba61-2bdeb1e0f994" />
+ots
 
-*(Screenshots können hier eingefügt werden.)*
