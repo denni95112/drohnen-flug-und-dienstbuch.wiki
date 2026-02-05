@@ -64,7 +64,3 @@ Ein Menü-Button (meist auf Smartphones und Tablets sichtbar), mit dem Sie die N
 | Schloss | Als Admin angemeldet | Zu normalem Nutzer wechseln |
 
 ---
-
-## Screenshots
-
-*(Screenshots können hier eingefügt werden.)*
