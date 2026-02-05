@@ -45,5 +45,6 @@ Als **Admin** können Sie:
 ---
 
 ## Screenshots
+<img width="1415" height="1063" alt="Screenshot From 2026-02-05 17-25-30" src="https://github.com/user-attachments/assets/cdb724cb-c733-47e9-9a4d-06b2c0c1bad4" />
+<img width="1413" height="1096" alt="Screenshot From 2026-02-05 17-25-55" src="https://github.com/user-attachments/assets/9aafe604-86b2-43c5-b9db-6751baef6ff8" />
 
-*(Screenshots können hier eingefügt werden.)*
