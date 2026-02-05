@@ -27,7 +27,7 @@ Die Daten basieren auf den erfassten Flügen. Es werden nur Flüge gezählt, die
 
 ---
 
-## Scree
+## Screenshots
 <img width="1555" height="937" alt="Screenshot From 2026-02-05 17-18-55" src="https://github.com/user-attachments/assets/f956ffd1-f48f-41b9-81b5-65b752a7cd77" />
 nshots
 
