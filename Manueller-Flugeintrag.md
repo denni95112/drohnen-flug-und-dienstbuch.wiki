@@ -7,7 +7,7 @@ Mit der Funktion **Manueller Eintrag** können Sie einen Flug **nachträglich** 
 ## Wann ist das sinnvoll?
 
 - Sie haben vergessen, den Flug im Dashboard zu starten.
-- Sie nutzen das **Drohnen-Einsatztagebuch** und wollen den Flug hier nachtragen.
+- Sie nutzen das **Drohnen-Einsatztagebuch** ohne Verbindung zum Dashbaord und wollen den Flug hier nachtragen.
 - Sie übertragen Flüge aus einer älteren Dokumentation.
 
 ---
