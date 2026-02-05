@@ -24,7 +24,3 @@ Die Seite **Über** informiert über das Projekt und die Anwendung.
 - **E-Mail**: info@open-drone-tools.de
 
 ---
-
-## Screenshots
-
-*(Screenshots können hier eingefügt werden.)*
