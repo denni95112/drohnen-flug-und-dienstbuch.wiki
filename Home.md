@@ -66,6 +66,12 @@ Die Anwendung ist als **WebApp** nutzbar: Sie können sie im Browser öffnen ode
 
 ---
 
+## Screenshots
+
+*(Screenshots können hier eingefügt werden.)*
+
+---
+
 ## Hilfe und Kontakt
 
 Bei Fragen zum Projekt:

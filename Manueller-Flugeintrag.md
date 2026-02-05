@@ -33,3 +33,9 @@ Mit der Funktion **Manueller Eintrag** können Sie einen Flug **nachträglich** 
 4. Klicken Sie auf **„Flug eintragen“**.
 
 Der Flug erscheint danach in der [Übersicht aller Flüge](Alle-Flüge-anzeigen) und wird in der [Akku-Übersicht](Akku-Übersicht) sowie bei der Flugzeit des Piloten berücksichtigt.
+
+---
+
+## Screenshots
+
+*(Screenshots können hier eingefügt werden.)*

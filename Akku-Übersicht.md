@@ -24,3 +24,9 @@ Für jede Drohne sehen Sie:
 ## Hinweis
 
 Die Daten basieren auf den erfassten Flügen. Es werden nur Flüge gezählt, die vollständig erfasst wurden (mit Start- und Endzeit).
+
+---
+
+## Screenshots
+
+*(Screenshots können hier eingefügt werden.)*

@@ -19,3 +19,9 @@ Nach erfolgreicher Anmeldung werden Sie automatisch zum [Dashboard](Dashboard) w
 
 - **Falsches Passwort**: Wenn das Passwort falsch ist, erscheint eine Fehlermeldung. Bei zu vielen Fehlversuchen wird die Anmeldung vorübergehend blockiert.
 - **Passwort vergessen**: Das Passwort wird bei der [Einrichtung](Einrichtung) festgelegt. Wenn Sie es vergessen haben, muss ein Administrator die Konfiguration anpassen oder die Einrichtung erneut durchführen.
+
+---
+
+## Screenshots
+
+*(Screenshots können hier eingefügt werden.)*

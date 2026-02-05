@@ -82,3 +82,9 @@ Die App erscheint auf dem Home-Bildschirm neben Ihren anderen Apps.
 - **Schneller Zugriff** – Start per App-Symbol statt Adresse eingeben
 - **Übersichtlicher** – Weniger Browser-Elemente, mehr Platz für die Anwendung
 - **Offline-Hinweise** – Bei schlechter Verbindung kann die App trotzdem geöffnet werden (abhängig von der Implementierung)
+
+---
+
+## Screenshots
+
+*(Screenshots können hier eingefügt werden.)*

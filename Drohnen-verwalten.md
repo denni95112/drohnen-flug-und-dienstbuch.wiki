@@ -34,3 +34,9 @@ In der Tabelle sehen Sie alle Drohnen mit:
 
 - Legen Sie zunächst mindestens eine Drohne an, bevor Sie Flüge erfassen.
 - Die Drohnen erscheinen auch in der [Akku-Übersicht](Akku-Übersicht), wo die Batterienutzung pro Drohne angezeigt wird.
+
+---
+
+## Screenshots
+
+*(Screenshots können hier eingefügt werden.)*

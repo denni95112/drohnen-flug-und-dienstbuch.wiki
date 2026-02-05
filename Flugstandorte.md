@@ -55,3 +55,9 @@ Als **Admin** können Sie:
 
 - **Tagesaktuell**: Im Dashboard erscheinen nur Standorte vom aktuellen Tag. Legen Sie den Standort also am Flugtag an.
 - **GPS**: Die automatische Standortbestimmung funktioniert am besten im Freien oder in der Nähe eines Fensters.
+
+---
+
+## Screenshots
+
+*(Screenshots können hier eingefügt werden.)*

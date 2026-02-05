@@ -25,3 +25,9 @@ In der Kopfzeile erscheint dann ein **Hinweissymbol** (Glocke), über das Sie zu
 
 - Führen Sie das Update **rechtzeitig** durch, damit alle neuen Funktionen korrekt arbeiten.
 - Bei größeren Installationen empfiehlt es sich, vor dem Update eine **Sicherung der Datenbank** zu erstellen.
+
+---
+
+## Screenshots
+
+*(Screenshots können hier eingefügt werden.)*

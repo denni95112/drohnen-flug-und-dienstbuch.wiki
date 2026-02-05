@@ -33,3 +33,9 @@ Die Datei wird verschlüsselt gespeichert und steht allen Nutzern zur Verfügung
 
 - Es werden nur **PDF-Dateien** unterstützt.
 - Die Dokumente werden sicher auf dem Server gespeichert (verschlüsselt).
+
+---
+
+## Screenshots
+
+*(Screenshots können hier eingefügt werden.)*

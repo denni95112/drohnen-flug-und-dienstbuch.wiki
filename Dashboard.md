@@ -46,3 +46,9 @@ Jeder Pilot erscheint als Karte mit seinem Namen. Die **Hintergrundfarbe** zeigt
 - **Ein Gerät**: Flüge sollten möglichst nur von einem Gerät gleichzeitig gestartet und beendet werden, um Verwechslungen zu vermeiden.
 - **Suche**: Über die Suchfunktion können Sie schnell einen bestimmten Piloten finden.
 - **Willkommensbereich**: Wenn noch keine Piloten angelegt sind, sehen Sie Hinweise zur Ersteinrichtung – z.B. Drohnen und Piloten unter den entsprechenden Menüpunkten anlegen.
+
+---
+
+## Screenshots
+
+*(Screenshots können hier eingefügt werden.)*

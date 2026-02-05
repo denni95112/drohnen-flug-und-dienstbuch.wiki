@@ -38,3 +38,9 @@ Mit **Dienst hinzufügen** erfassen Sie **Dienste, Einsätze und Verwaltungsterm
 ## Was passiert danach?
 
 Der Eintrag erscheint im [Dienstbuch](Dienstbuch). Dort können Admins ihn später bearbeiten oder löschen. Aus den Einträgen werden auch Statistiken berechnet (z.B. Gesamtstunden, Personenstunden).
+
+---
+
+## Screenshots
+
+*(Screenshots können hier eingefügt werden.)*

@@ -33,3 +33,9 @@ Die **Einrichtung** erscheint automatisch, wenn die Anwendung zum ersten Mal ges
 - **Einsatzdoku**: Wenn Sie das Einsatztagebuch parallel nutzen, ist es sinnvoll, denselben Datenbank-Pfad zu verwenden, damit beide Anwendungen auf dieselben Daten zugreifen können.
 
 Nach dem Absenden des Formulars wird die Datenbank eingerichtet. Danach können Sie sich mit dem WebApp-Passwort anmelden.
+
+---
+
+## Screenshots
+
+*(Screenshots können hier eingefügt werden.)*

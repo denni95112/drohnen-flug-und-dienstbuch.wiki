@@ -39,3 +39,9 @@ Als **Admin** haben Sie zusätzlich die Möglichkeit:
 
 - **Flug bearbeiten** – Endzeit und Batterienummer können nachträglich angepasst werden
 - **Flug löschen** – Ein Flug kann vollständig entfernt werden (nach Bestätigung)
+
+---
+
+## Screenshots
+
+*(Screenshots können hier eingefügt werden.)*

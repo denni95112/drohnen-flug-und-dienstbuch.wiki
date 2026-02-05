@@ -41,3 +41,9 @@ Als **Admin** können Sie:
 
 - **Bearbeiten** – Start- und Endzeit, Typ, Notizen und Anwesenheitsliste ändern
 - **Löschen** – Einen Eintrag vollständig entfernen (nach Bestätigung)
+
+---
+
+## Screenshots
+
+*(Screenshots können hier eingefügt werden.)*

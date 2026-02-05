@@ -41,3 +41,9 @@ Es gibt zwei Wege:
 
 - **Falsches Passwort**: Bei einem falschen Admin-Passwort erscheint eine Fehlermeldung. Nach **drei Fehlversuchen** wird die Admin-Anmeldung für etwa 30 Minuten blockiert.
 - **Passwort vergessen**: Das Admin-Passwort wird bei der Einrichtung gesetzt. Bei Verlust muss die Konfigurationsdatei angepasst werden.
+
+---
+
+## Screenshots
+
+*(Screenshots können hier eingefügt werden.)*

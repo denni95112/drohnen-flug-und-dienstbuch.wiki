@@ -45,3 +45,9 @@ Sie können die Liste sortieren nach:
 
 - **Mindestflugzeit**: Im [Dashboard](Dashboard) werden Piloten grün (erfüllt), orange (Flug läuft) oder rot (noch nicht erfüllt) angezeigt.
 - **Fernpilotenscheine**: Die Scheine sind optional. Wenn Sie sie eintragen und „Sperren wenn Fernpilotenschein ungültig“ aktivieren, wird der Pilot blockiert, sobald ein Schein abgelaufen ist.
+
+---
+
+## Screenshots
+
+*(Screenshots können hier eingefügt werden.)*

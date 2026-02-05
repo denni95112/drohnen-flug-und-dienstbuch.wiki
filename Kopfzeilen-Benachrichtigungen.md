@@ -62,3 +62,9 @@ Ein Menü-Button (meist auf Smartphones und Tablets sichtbar), mit dem Sie die N
 | Glocke (ohne Text) | Datenbank-Update nötig | Zur Update-Seite gehen |
 | Glocke + Versionsnummer (z.B. „v1.1.0“) | Neue Version verfügbar | Admin: Update-Tool öffnen / Nutzer: GitHub öffnen |
 | Schloss | Als Admin angemeldet | Zu normalem Nutzer wechseln |
+
+---
+
+## Screenshots
+
+*(Screenshots können hier eingefügt werden.)*
