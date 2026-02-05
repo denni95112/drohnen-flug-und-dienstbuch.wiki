@@ -26,7 +26,3 @@ In der Anwendung: **Über → Changelog anzeigen** oder direkt über das Menü *
 Schauen Sie regelmäßig in den Changelog, um zu erfahren, welche neuen Funktionen verfügbar sind und ob ein Update sinnvoll ist.
 
 ---
-
-## Screenshots
-
-*(Screenshots können hier eingefügt werden.)*
