@@ -50,5 +50,6 @@ Jeder Pilot erscheint als Karte mit seinem Namen. Die **Hintergrundfarbe** zeigt
 ---
 
 ## Screenshots
+<img width="1272" height="923" alt="Screenshot From 2026-02-05 16-17-54" src="https://github.com/user-attachments/assets/95874331-a8e9-4e99-8f62-f36792d94f5b" />
 
-*(Screenshots können hier eingefügt werden.)*
+
