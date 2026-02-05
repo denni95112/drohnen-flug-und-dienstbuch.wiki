@@ -45,5 +45,6 @@ Es gibt zwei Wege:
 ---
 
 ## Screenshots
+<img width="2258" height="930" alt="Screenshot From 2026-02-05 17-30-22" src="https://github.com/user-attachments/assets/81a0b43a-ed5d-49ed-bbc7-fef761010d5b" />
 
-*(Screenshots können hier eingefügt werden.)*
+
