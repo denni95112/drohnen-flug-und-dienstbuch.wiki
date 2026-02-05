@@ -37,5 +37,6 @@ Der Flug erscheint danach in der [Übersicht aller Flüge](Alle-Flüge-anzeigen)
 ---
 
 ## Screenshots
+<img width="1323" height="1041" alt="Screenshot From 2026-02-05 17-20-21" src="https://github.com/user-attachments/assets/89e81a32-5659-4f84-872d-3e7b3aaf8379" />
 
-*(Screenshots können hier eingefügt werden.)*
+
