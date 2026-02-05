@@ -48,6 +48,8 @@ Die Anwendung ist als **WebApp** nutzbar: Sie können sie im Browser öffnen ode
 | [Dienst hinzufügen](Dienst-hinzufügen) | Dienste, Einsätze und Verwaltungstermine anlegen |
 | [Dienstbuch](Dienstbuch) | Alle Dienste anzeigen und bearbeiten |
 | [Dokumente](Dokumente) | PDF-Dokumente hochladen und herunterladen |
+| [Admin Login](Admin-Login) | Als Admin anmelden, Rechte und Abmelden |
+| [Kopfzeilen-Benachrichtigungen](Kopfzeilen-Benachrichtigungen) | Symbole in der Kopfzeile und ihre Bedeutung |
 | [Über](Über) | Informationen zum Projekt und zur Version |
 | [Datenbank Update](Datenbank-Update) | Datenbank-Updates nach Versionswechsel durchführen |
 | [Changelog](Changelog) | Änderungen und Updates der Anwendung |

@@ -18,6 +18,8 @@
 
 **Sonstiges**
 - [Anmeldung (Login)](Anmeldung-Login)
+- [Admin Login](Admin-Login)
+- [Kopfzeilen-Benachrichtigungen](Kopfzeilen-Benachrichtigungen)
 - [Einrichtung](Einrichtung)
 - [Datenbank Update](Datenbank-Update)
 - [Über](Über)
