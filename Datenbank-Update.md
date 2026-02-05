@@ -27,7 +27,3 @@ In der Kopfzeile erscheint dann ein **Hinweissymbol** (Glocke), über das Sie zu
 - Bei größeren Installationen empfiehlt es sich, vor dem Update eine **Sicherung der Datenbank** zu erstellen.
 
 ---
-
-## Screenshots
-
-*(Screenshots können hier eingefügt werden.)*
