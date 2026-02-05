@@ -43,11 +43,13 @@ In der Tabelle sehen Sie alle angelegten Standorte mit:
 Als **Admin** können Sie:
 
 - Standorte **bearbeiten** (Name, Beschreibung, Datum, Übung/Einsatz)
-- **Dateien** zu Standorten hochladen (z.B. Karten, Genehmigungen)
-- Dateien wieder **herunterladen**
 - Standorte **löschen**
 
 ---
+
+### Datenablage
+- **Dateien** zu Standorten hochladen (z.B. Karten, Genehmigungen, Protokolle)
+- Dateien wieder **herunterladen**
 
 ## Hinweise
 
