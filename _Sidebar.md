@@ -17,6 +17,7 @@
 - [Dokumente](Dokumente)
 
 **Sonstiges**
+- [PWA – Als App installieren](PWA-installieren)
 - [Anmeldung (Login)](Anmeldung-Login)
 - [Admin Login](Admin-Login)
 - [Kopfzeilen-Benachrichtigungen](Kopfzeilen-Benachrichtigungen)

@@ -53,6 +53,7 @@ Die Anwendung ist als **WebApp** nutzbar: Sie können sie im Browser öffnen ode
 | [Über](Über) | Informationen zum Projekt und zur Version |
 | [Datenbank Update](Datenbank-Update) | Datenbank-Updates nach Versionswechsel durchführen |
 | [Changelog](Changelog) | Änderungen und Updates der Anwendung |
+| [PWA – Als App installieren](PWA-installieren) | Anwendung als App auf dem Gerät installieren |
 
 ---
 
@@ -61,7 +62,7 @@ Die Anwendung ist als **WebApp** nutzbar: Sie können sie im Browser öffnen ode
 - **Flugstandorte**: Es werden nur Standorte vom **aktuellen Tag** im Dashboard angezeigt. Legen Sie den Standort also am Flugtag an.
 - **Einsatzdoku**: Wenn Sie das **Drohnen-Einsatztagebuch** nutzen, kann es Flüge und Standorte automatisch übernehmen. Ein Link dazu kann in der Einrichtung hinterlegt werden.
 - **Admin-Passwort**: Mit dem Admin-Passwort haben Sie mehr Rechte – z.B. Dienste und Flüge bearbeiten oder löschen, Dokumente hochladen.
-- **WebApp installieren**: Im Browser gibt es oft die Option „Zum Startbildschirm hinzufügen“ oder „Als App installieren“ – dann haben Sie die Anwendung wie eine App auf dem Gerät.
+- **WebApp installieren**: Unter [PWA – Als App installieren](PWA-installieren) erfahren Sie, wie Sie die Anwendung auf dem Smartphone oder Tablet wie eine App einrichten (Chrome, Firefox, Safari).
 
 ---
 
