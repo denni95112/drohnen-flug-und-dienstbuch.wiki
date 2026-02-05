@@ -42,5 +42,5 @@ Der Eintrag erscheint im [Dienstbuch](Dienstbuch). Dort können Admins ihn spät
 ---
 
 ## Screenshots
-<img width="1415" height="1063" alt="Screenshot From 2026-02-05 17-23-58" src="https://github.com/user-attachments/assets/a8d08c93-8cdc-4d75-80be-c710b2694c88" />
+<img src="https://github.com/user-attachments/assets/a8d08c93-8cdc-4d75-80be-c710b2694c88" alt="Screenshot Dienst hinzufügen" style="max-width: 100%; height: auto;" />
 

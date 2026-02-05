@@ -23,6 +23,6 @@ Nach erfolgreicher Anmeldung werden Sie automatisch zum [Dashboard](Dashboard) w
 ---
 
 ## Screenshots
-<img width="820" height="842" alt="Screenshot From 2026-02-05 17-28-43" src="https://github.com/user-attachments/assets/5525d33a-737d-4986-9b21-c689694e93ed" />
+<img src="https://github.com/user-attachments/assets/5525d33a-737d-4986-9b21-c689694e93ed" alt="Screenshot Anmeldung Login" style="max-width: 100%; height: auto;" />
 
 

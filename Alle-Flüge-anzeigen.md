@@ -44,5 +44,5 @@ Als **Admin** haben Sie zusätzlich die Möglichkeit:
 
 ## Screenshots
 
-<img width="1250" height="1098" alt="Screenshot From 2026-02-05 17-16-38" src="https://github.com/user-attachments/assets/8a161ee1-cb5d-4386-9916-4b6c073907c3" />
+<img src="https://github.com/user-attachments/assets/8a161ee1-cb5d-4386-9916-4b6c073907c3" alt="Screenshot Alle Flüge anzeigen" style="max-width: 100%; height: auto;" />
 

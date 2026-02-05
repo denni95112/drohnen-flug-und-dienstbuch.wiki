@@ -38,4 +38,4 @@ In der Tabelle sehen Sie alle Drohnen mit:
 ---
 
 ## Screenshots
-<img width="1551" height="1103" alt="Screenshot From 2026-02-05 17-22-58" src="https://github.com/user-attachments/assets/dcba131e-2725-44aa-b5ae-7fd4454ddf1b" />
+<img src="https://github.com/user-attachments/assets/dcba131e-2725-44aa-b5ae-7fd4454ddf1b" alt="Screenshot Drohnen verwalten" style="max-width: 100%; height: auto;" />
