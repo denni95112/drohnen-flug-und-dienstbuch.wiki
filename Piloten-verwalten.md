@@ -50,4 +50,5 @@ Sie können die Liste sortieren nach:
 
 ## Screenshots
 
-*(Screenshots können hier eingefügt werden.)*
+<img width="1157" height="1116" alt="Screenshot From 2026-02-05 17-21-23" src="https://github.com/user-attachments/assets/d72ccdd9-6e8f-4f34-acf7-1cd8c3be37a6" />
+
