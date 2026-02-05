@@ -36,8 +36,7 @@ Jeder Pilot erscheint als Karte mit seinem Namen. Die **Hintergrundfarbe** zeigt
 ## Wie beende ich einen Flug?
 
 1. Klicken Sie bei dem Pilot, dessen Flug beendet werden soll, auf **„Flug beenden“**.
-2. Optional können Sie die **Batterienummer** anpassen, falls Sie während des Flugs die Batterie gewechselt haben.
-3. Bestätigen Sie mit „Flug beenden“.
+2. Bestätigen Sie mit „Flug beenden“.
 
 ---
 
