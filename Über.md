@@ -14,7 +14,7 @@ Die Seite **Über** informiert über das Projekt und die Anwendung.
   - Drohnen-Flug-und-Dienstbuch (dieses Projekt)
   - Drone Mission Mapper (in Planung)
 - **Lizenz** – MIT-Lizenz (Open Source)
-- **Unterstützung** – Option, den Entwickler finanziell zu unterstützen (z.B. „Buy Me a Coffee“)
+- **Unterstützung** – Option, den Entwickler finanziell zu unterstützen
 
 ---
 
