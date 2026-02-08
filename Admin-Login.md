@@ -1,6 +1,6 @@
 # Admin Login
 
-Mit dem **Admin-Login** wechseln Sie von einem normalen Nutzer zu einem Administrator. Als Admin haben Sie erweiterte Rechte: Sie können Dienste und Flüge bearbeiten oder löschen, Dokumente hochladen, Standorte bearbeiten und das Update-Tool nutzen.
+Mit dem **Admin-Login** wechseln Sie von einem normalen Nutzer zu einem Administrator. Als Admin haben Sie erweiterte Rechte: Sie können Dienste und Flüge bearbeiten oder löschen, Dokumente hochladen, Standorte bearbeiten, die **[Admin-Seite](Admin-Seite)** (Datenbank, Einstellungen, Logo, API-Tokens) nutzen und das Update-Tool ausführen.
 
 ---
 

@@ -20,6 +20,7 @@
 - [PWA – Als App installieren](PWA-installieren)
 - [Anmeldung (Login)](Anmeldung-Login)
 - [Admin Login](Admin-Login)
+- [Admin-Seite (Verwaltung & API-Tokens)](Admin-Seite)
 - [Kopfzeilen-Benachrichtigungen](Kopfzeilen-Benachrichtigungen)
 - [Einrichtung](Einrichtung)
 - [Datenbank Update](Datenbank-Update)

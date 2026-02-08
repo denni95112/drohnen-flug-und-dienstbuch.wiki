@@ -49,6 +49,7 @@ Die Anwendung ist als **WebApp** nutzbar: Sie können sie im Browser öffnen ode
 | [Dienstbuch](Dienstbuch) | Alle Dienste anzeigen und bearbeiten |
 | [Dokumente](Dokumente) | PDF-Dokumente hochladen und herunterladen |
 | [Admin Login](Admin-Login) | Als Admin anmelden, Rechte und Abmelden |
+| [Admin-Seite](Admin-Seite) | Verwaltung: Datenbank, Einstellungen, Logo, API-Tokens, Update-Tool |
 | [Kopfzeilen-Benachrichtigungen](Kopfzeilen-Benachrichtigungen) | Symbole in der Kopfzeile und ihre Bedeutung |
 | [Über](Über) | Informationen zum Projekt und zur Version |
 | [Datenbank Update](Datenbank-Update) | Datenbank-Updates nach Versionswechsel durchführen |
@@ -60,8 +61,8 @@ Die Anwendung ist als **WebApp** nutzbar: Sie können sie im Browser öffnen ode
 ## Tipps für die Nutzung
 
 - **Flugstandorte**: Es werden nur Standorte vom **aktuellen Tag** im Dashboard angezeigt. Legen Sie den Standort also am Flugtag an.
-- **Einsatzdoku**: Wenn Sie das **Drohnen-Einsatztagebuch** nutzen, kann es Flüge und Standorte automatisch übernehmen. Ein Link dazu kann in der Einrichtung hinterlegt werden.
-- **Admin-Passwort**: Mit dem Admin-Passwort haben Sie mehr Rechte – z.B. Dienste und Flüge bearbeiten oder löschen, Dokumente hochladen.
+- **Einsatzdoku**: Wenn Sie das **Drohnen-Einsatztagebuch** nutzen, kann es Flüge und Standorte per API übernehmen. In der [Admin-Seite](Admin-Seite) unter „API-Tokens“ einen Token erstellen und im Einsatztagebuch eintragen.
+- **Admin-Passwort**: Mit dem Admin-Passwort haben Sie mehr Rechte – z.B. [Admin-Seite](Admin-Seite) (Datenbank, Einstellungen, API-Tokens), Dienste und Flüge bearbeiten oder löschen, Dokumente hochladen.
 - **WebApp installieren**: Unter [PWA – Als App installieren](PWA-installieren) erfahren Sie, wie Sie die Anwendung auf dem Smartphone oder Tablet wie eine App einrichten (Chrome, Firefox, Safari).
 
 ---
