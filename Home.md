@@ -3,7 +3,7 @@
 Willkommen im Wiki zum **Drohnen-Flug-und-Dienstbuch**! Diese Anwendung unterstützt Drohnengruppen und BOS-Einheiten (Behörden und Organisationen mit Sicherheitsaufgaben) bei der Verwaltung von Flügen, Diensten und Einsätzen.
 
 > [!WARNING]
-> **Sie nutzen noch Version 1.1.8 oder älter?** Lesen Sie vor dem Update die Seite [Updates](Updates). Der alte Updater löscht die Datenbank, wenn sie im Programmordner liegt.
+> **Sie nutzen noch Version 1.1.9 oder älter?** Lesen Sie vor dem Update die Seite [Updates](Updates). Der alte Updater kann Ihre Datenbank oder Programmdateien löschen.
 
 ---
 

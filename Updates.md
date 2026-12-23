@@ -3,11 +3,11 @@
 Neue Versionen installieren Admins mit dem **Update-Tool** in der Anwendung oder von Hand.
 
 > [!WARNING]
-> **Vor dem Update von Version 1.1.8 oder älter unbedingt lesen:** Der alte Updater löscht Dateien, die nicht zum Release gehören. Liegt die Datenbank im Programmordner (z. B. `db/drone-dashboard-database.sqlite`), **wird sie beim Update gelöscht**. Ersetzen Sie zuerst den Updater, wie unten beschrieben.
+> **Vor dem Update von Version 1.1.9 oder älter unbedingt lesen:** Der Updater bis 1.1.8 löscht Dateien, die nicht zum Release gehören. Liegt die Datenbank im Programmordner (z. B. `db/drone-dashboard-database.sqlite`), **wird sie beim Update gelöscht**. Der Updater von 1.1.9 löscht Programmdateien, wenn das Release auf dem Server nicht vollständig entpackt wurde. Ersetzen Sie zuerst den Updater, wie unten beschrieben.
 
 ---
 
-## Von Version 1.1.8 oder älter aktualisieren
+## Von Version 1.1.9 oder älter aktualisieren
 
 Welche Version installiert ist, steht am Ende jeder Seite. Sie brauchen Zugriff auf die Dateien auf dem Server, z. B. per FTP oder SSH.
 
@@ -19,11 +19,11 @@ Welche Version installiert ist, steht am Ende jeder Seite. Sie brauchen Zugriff 
 
 Vor Version 1.1.0 gibt es kein Update-Tool. [Aktualisieren Sie dann von Hand](#von-hand-aktualisieren).
 
-Ersetzen Sie die Datei auch, wenn Ihre Datenbank außerhalb des Programmordners liegt. Der alte Updater erneuert sich beim Update nicht selbst und löscht auch andere eigene Dateien im Programmordner.
+Ersetzen Sie die Datei auch, wenn Ihre Datenbank außerhalb des Programmordners liegt. Der Updater bis 1.1.8 erneuert sich beim Update nicht selbst und löscht auch andere eigene Dateien im Programmordner.
 
 ---
 
-## Ab Version 1.1.9 aktualisieren
+## Ab Version 1.1.10 aktualisieren
 
 1. Melden Sie sich [als Admin an](Admin-Login).
 2. Laden Sie in der [Verwaltung](Admin-Seite) mit **„Datenbank herunterladen“** eine Sicherung herunter.
@@ -59,6 +59,8 @@ Dieser Weg eignet sich, wenn das Update-Tool nicht funktioniert.
 
 | Problem | Lösung |
 |---------|--------|
+| **App nach dem Update nicht erreichbar**, z. B. „View file not found“ | Es fehlen Programmdateien. Spielen Sie die Version [von Hand](#von-hand-aktualisieren) noch einmal ein. Ihre Daten bleiben erhalten |
+| **„Das Release konnte nicht vollständig entpackt werden“** | Auf dem Server fehlt Speicherplatz, auch im temporären Ordner von PHP. An der App wurde nichts geändert |
 | **„Updates sind noch nicht möglich“** | Auf dem Server fehlt die PHP-Erweiterung `zip`. Das Update-Tool zeigt die Schritte zur Installation an |
 | **„Datei konnte nicht geschrieben werden (Schreibrechte prüfen)“** | Der Webserver braucht Schreibrechte im gesamten Ordner der Anwendung |
 | **„Die Suche nach Updates hat nicht geklappt“** | Der Server konnte die Versionen nicht von GitHub laden. Prüfen Sie seine Internetverbindung. Meldet das Protokoll einen Zertifikatsfehler, legen Sie die Datei [cacert.pem](https://curl.se/ca/cacert.pem) in den Ordner der Anwendung. Sonst aktualisieren Sie von Hand |
