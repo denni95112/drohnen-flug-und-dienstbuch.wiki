@@ -1,46 +1,48 @@
-# Dienst hinzufügen
+# Dienst anlegen
 
-Mit **Dienst hinzufügen** erfassen Sie **Dienste, Einsätze und Verwaltungstermine**. Dabei können Sie auch festhalten, welche Piloten anwesend waren.
+Mit **Dienst anlegen** erfassen Sie **Dienste, Einsätze und Verwaltungstermine** und halten fest, wer dabei war. Das können alle angemeldeten Nutzer.
 
 ---
 
-## Wofür eignet sich das?
+## Welche Typen gibt es?
 
-- **Dienst** – Reguläre Übungs- oder Bereitschaftsdienste
-- **Einsatz** – Echte Einsätze
-- **Verwaltung** – Besprechungen, Schulungen, Planungstermine
+- **Dienst** – zum Beispiel Übungs- oder Bereitschaftsdienste
+- **Einsatz** – echte Einsätze
+- **Verwaltung** – zum Beispiel Besprechungen oder Planungstermine
 
 ---
 
 ## Welche Angaben brauchen Sie?
 
+Alle Felder sind Pflichtfelder.
+
 | Feld | Erklärung |
 |------|-----------|
-| **Startdatum und -zeit** | Wann hat der Dienst/Einsatz begonnen? |
-| **Enddatum und -zeit** | Wann war er beendet? |
+| **Beginn** | Datum und Uhrzeit |
+| **Ende** | Datum und Uhrzeit, muss nach dem Beginn liegen |
 | **Typ** | Dienst, Einsatz oder Verwaltung |
-| **Notizen** | Beschreibung, was gemacht wurde, Besonderheiten usw. |
-| **Anwesenheitsliste** | Welche Piloten waren dabei? (Mindestens einer muss ausgewählt werden) |
+| **Notizen** | Was wurde gemacht? Zum Beispiel Übungsthema oder Einsatzstichwort |
+| **Teilnehmer** | Welche Piloten waren dabei? Mindestens einer muss ausgewählt sein. |
 
 ---
 
 ## So legen Sie einen Dienst an
 
-1. Gehen Sie zu **Verwaltung → Dienst anlegen**.
-2. Tragen Sie Start- und Endzeit ein.
-3. Wählen Sie den **Typ** (Dienst, Einsatz oder Verwaltung).
-4. Füllen Sie die **Notizen** aus (Pflichtfeld).
-5. Haken Sie alle anwesenden **Piloten** an.
-6. Klicken Sie auf **„Dienst hinzufügen“**.
+1. Öffnen Sie **Dienste** und klicken Sie auf **„Dienst anlegen“**.
+2. Tragen Sie **Beginn** und **Ende** ein.
+3. Wählen Sie den **Typ**.
+4. Füllen Sie die **Notizen** aus.
+5. Tippen Sie alle **Teilnehmer** an.
+6. Klicken Sie auf **„Dienst anlegen“**.
+
+![Formular „Dienst anlegen“](images/dienst-anlegen.png)
+
+Fehlt eine Angabe, nennt die App die leeren Felder.
 
 ---
 
 ## Was passiert danach?
 
-Der Eintrag erscheint im [Dienstbuch](Dienstbuch). Dort können Admins ihn später bearbeiten oder löschen. Aus den Einträgen werden auch Statistiken berechnet (z.B. Gesamtstunden, Personenstunden).
+Der Eintrag erscheint im [Dienstbuch](Dienstbuch) und zählt dort in der Jahresübersicht mit. Bearbeiten und löschen können ihn nur Admins.
 
----
-
-## Screenshots
-<img src="https://github.com/user-attachments/assets/a8d08c93-8cdc-4d75-80be-c710b2694c88" alt="Screenshot Dienst hinzufügen" style="max-width: 100%; height: auto;" />
-
+[Deaktivierte Piloten](Piloten-verwalten) stehen nicht zur Auswahl.

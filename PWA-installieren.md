@@ -9,10 +9,21 @@ Die Anwendung ist als **PWA** (Progressive Web App) nutzbar. Das bedeutet: Sie k
 **PWA** steht für **Progressive Web App** (deutsch: progressive Webanwendung). Gemeint ist eine Website, die sich wie eine App verhält:
 
 - Sie kann auf dem **Startbildschirm** oder **Home-Bildschirm** angeheftet werden
-- Sie öffnet sich oft **ohne Adressleiste** – wie eine native App
-- Auf dem Smartphone oder Tablet haben Sie einen **direkten Zugriff** ohne die Adresse jedes Mal einzugeben
+- Sie öffnet sich **ohne Adressleiste** – wie eine native App
+- Sie haben **direkten Zugriff**, ohne die Adresse jedes Mal einzugeben
+
+<img src="images/handy-dashboard.png" alt="Dashboard auf dem Handy" width="300">
 
 Für Sie als Nutzer bedeutet das: Die Anwendung lässt sich bequem wie eine App nutzen, ohne sie aus einem App-Store herunterzuladen.
+
+---
+
+## Voraussetzungen
+
+- Die Anwendung ist über **HTTPS** erreichbar (Adresse beginnt mit `https://`).
+- Öffnen Sie zuerst die [Anmeldeseite](Anmeldung-Login) und melden Sie sich an.
+
+Name und Kurzname der App werden bei der [Einrichtung](Einrichtung) festgelegt.
 
 ---
 
@@ -29,12 +40,14 @@ Die App erscheint auf dem Startbildschirm bzw. im App-Menü und lässt sich wie 
 
 ---
 
-### Firefox (Android, Windows, Mac)
+### Firefox (Android)
 
-1. Öffnen Sie die Anwendung im Firefox-Browser.
-2. Öffnen Sie das Menü (drei Striche).
-3. Wählen Sie **„Installieren“** oder **„Zum Startbildschirm hinzufügen“** (auf Android).
+1. Öffnen Sie die Anwendung in Firefox.
+2. Öffnen Sie das Menü (drei Punkte).
+3. Wählen Sie **„Installieren“** oder **„Zum Startbildschirm hinzufügen“**.
 4. Bestätigen Sie die Installation.
+
+Am Computer verwenden Sie zum Installieren Chrome oder Edge, auf dem Mac auch Safari.
 
 ---
 
@@ -70,7 +83,7 @@ Die App erscheint auf dem Home-Bildschirm neben Ihren anderen Apps.
 | Gerät / Browser | Vorgehen |
 |-----------------|----------|
 | **Chrome** (Android, PC) | Menü → „App installieren“ oder Icon in der Adressleiste |
-| **Firefox** (Android, PC) | Menü → „Installieren“ |
+| **Firefox** (Android) | Menü → „Installieren“ oder „Zum Startbildschirm hinzufügen“ |
 | **Safari** (iPhone/iPad) | Teilen-Symbol → „Zum Home-Bildschirm“ |
 | **Safari** (Mac) | Datei → „Zum Dock hinzufügen“ |
 | **Edge** (Windows, Android) | Menü oder Adressleiste → „App installieren“ |
@@ -81,6 +94,11 @@ Die App erscheint auf dem Home-Bildschirm neben Ihren anderen Apps.
 
 - **Schneller Zugriff** – Start per App-Symbol statt Adresse eingeben
 - **Übersichtlicher** – Weniger Browser-Elemente, mehr Platz für die Anwendung
-- **Offline-Hinweise** – Bei schlechter Verbindung kann die App trotzdem geöffnet werden (abhängig von der Implementierung)
 
 ---
+
+## Hinweise
+
+- **Internetverbindung nötig**: Die installierte App braucht wie im Browser eine Verbindung zum Server. Ohne Verbindung öffnet sie sich nicht.
+- **Anmeldung**: Sie bleiben auch in der App 30 Tage angemeldet.
+- **Updates**: Eine neue Version installiert der Admin auf dem Server. Auf Ihrem Gerät müssen Sie nichts aktualisieren.

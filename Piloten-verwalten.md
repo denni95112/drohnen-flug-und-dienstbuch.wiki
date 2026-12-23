@@ -1,54 +1,55 @@
-# Piloten verwalten
+# Piloten
 
-Auf der Seite **Piloten verwalten** legen Sie alle Drohnenpiloten an und können ihre Daten bearbeiten. Diese Piloten erscheinen dann im [Dashboard](Dashboard) und können Flüge durchführen.
+Unter **Piloten** legen Sie alle Drohnenpiloten an und bearbeiten ihre Daten. Das können alle angemeldeten Nutzer. Aktive Piloten erscheinen im [Dashboard](Dashboard) und in den Auswahllisten.
+
+![Liste der Piloten mit Status und Fernpilotenscheinen](images/piloten.png)
 
 ---
 
 ## Neuen Piloten anlegen
 
-1. Geben Sie den **Namen** des Piloten ein.
-2. Tragen Sie die **Mindestflugminuten pro 3 Monate** ein (Standard: 45 Minuten). Jeder Pilot soll diese Mindestflugzeit in jedem Vierteljahr erfüllen.
-3. Optional: **A1/A3 Fernpilotenschein** – ID und Gültigkeitsdatum
-4. Optional: **A2 Fernpilotenschein** – ID und Gültigkeitsdatum
-5. Optional: **„Sperren wenn Fernpilotenschein ungültig“** – Wenn aktiviert, kann der Pilot nicht fliegen, wenn ein Schein abgelaufen ist
-6. Klicken Sie auf **„Hinzufügen“**
+1. Klicken Sie auf **„Pilot anlegen“**.
+2. Geben Sie den **Namen** ein.
+3. Passen Sie bei Bedarf den Wert bei **„Benötigte Flugminuten in 3 Monaten“** an (Vorgabe: 45). Es zählt immer der Zeitraum der letzten 3 Monate bis heute.
+4. Optional: **A1/A3 Fernpilotenschein** und **A2 Fernpilotenschein** mit **Nummer** und **Gültig bis**
+5. Optional: **„Sperren, wenn kein Schein gültig ist“**
+6. Klicken Sie auf **„Pilot anlegen“**.
+
+![Dialog „Pilot anlegen“](images/pilot-anlegen.png)
 
 ---
 
 ## Vorhandene Piloten
 
-In der Tabelle sehen Sie alle Piloten mit:
+Zu jedem Piloten sehen Sie die benötigten Flugminuten, die ID, beide Fernpilotenscheine und den Status:
 
-- Name
-- Benötigte Flugminuten pro 3 Monate
-- Status der A1/A3- und A2-Fernpilotenscheine
-- Schaltflächen zum Bearbeiten und Löschen
+| Status | Bedeutung |
+|--------|-----------|
+| **Aktiv** | Der Pilot steht im Dashboard und in den Auswahllisten. |
+| **Gesperrt, kein gültiger Schein** | Die Sperre ist aktiviert und kein Schein ist gültig. |
+| **Deaktiviert** | Der Pilot ist ausgeblendet, seine Flüge bleiben erhalten. |
 
-### Sortierung
+Läuft ein Schein in den nächsten 60 Tagen ab, steht dort zum Beispiel **„Läuft in 30 Tagen ab“**. Ist er nicht mehr gültig, steht dort **„Abgelaufen“**.
 
-Sie können die Liste sortieren nach:
-
-- Name
-- ID
-- A1/A3 Ablaufdatum
-- A2 Ablaufdatum
+Mit **„Sortieren nach“** ordnen Sie die Liste nach **Name**, **ID**, **Ablauf A1/A3** oder **Ablauf A2**. Bei den Ablaufdaten steht der Schein oben, der zuerst abläuft. Piloten ohne Ablaufdatum stehen am Ende.
 
 ---
 
-## Piloten bearbeiten
+## Sperre bei ungültigem Fernpilotenschein
 
-Über den Button **„Bearbeiten“** können Sie alle Angaben eines Piloten ändern – Name, Mindestflugminuten, Scheine und die Option zum Sperren bei ungültigem Schein.
+Ist **„Sperren, wenn kein Schein gültig ist“** aktiviert, kann der Pilot im Dashboard keinen Flug starten. Es lassen sich für ihn auch keine Flüge [nachtragen](Manueller-Flugeintrag).
 
----
-
-## Hinweise
-
-- **Mindestflugzeit**: Im [Dashboard](Dashboard) werden Piloten grün (erfüllt), orange (Flug läuft) oder rot (noch nicht erfüllt) angezeigt.
-- **Fernpilotenscheine**: Die Scheine sind optional. Wenn Sie sie eintragen und „Sperren wenn Fernpilotenschein ungültig“ aktivieren, wird der Pilot blockiert, sobald ein Schein abgelaufen ist.
+- **Ein** gültiger Schein genügt, A1/A3 oder A2.
+- Entscheidend ist das Datum bei **„Gültig bis“**. Am letzten Gültigkeitstag gilt der Schein noch. Ohne Datum gilt er nicht als gültig.
+- [Simulator-Stunden](Simulator-Stunden) können Sie trotz Sperre eintragen.
 
 ---
 
-## Screenshots
+## Piloten bearbeiten, deaktivieren oder löschen
 
-<img src="https://github.com/user-attachments/assets/d72ccdd9-6e8f-4f34-acf7-1cd8c3be37a6" alt="Screenshot Piloten verwalten" style="max-width: 100%; height: auto;" />
+- **Bearbeiten** – Sie können alle Angaben ändern und mit **„Änderungen speichern“** übernehmen.
+- **Deaktivieren** – Setzen Sie beim Bearbeiten den Haken **„Pilot deaktivieren“**. Der Pilot fehlt dann auf der Startseite und in den Auswahllisten. Ohne den Haken ist er wieder aktiv.
+- **Löschen** – Das ist nur möglich, wenn für den Piloten keine Flüge eingetragen sind. Auch Simulator-Stunden zählen als Flüge.
 
+> [!WARNING]
+> Beim Löschen verschwindet der Pilot auch aus den Teilnehmerlisten im [Dienstbuch](Dienstbuch), und die Personenstunden sinken. War er bei Diensten dabei, deaktivieren Sie ihn stattdessen.

@@ -4,25 +4,29 @@
 
 **Flugbetrieb**
 - [Dashboard](Dashboard)
-- [Flugstandorte](Flugstandorte)
 - [Alle Flüge anzeigen](Alle-Flüge-anzeigen)
+- [Manueller Flugeintrag](Manueller-Flugeintrag)
+- [Simulator-Stunden](Simulator-Stunden)
+- [Flugstandorte](Flugstandorte)
 - [Akku-Übersicht](Akku-Übersicht)
 
-**Verwaltung**
-- [Manueller Flugeintrag](Manueller-Flugeintrag)
+**Dienste und Stammdaten**
+- [Dienstbuch](Dienstbuch)
+- [Dienst hinzufügen](Dienst-hinzufügen)
 - [Piloten verwalten](Piloten-verwalten)
 - [Drohnen verwalten](Drohnen-verwalten)
-- [Dienst hinzufügen](Dienst-hinzufügen)
-- [Dienstbuch](Dienstbuch)
 - [Dokumente](Dokumente)
 
-**Sonstiges**
-- [PWA – Als App installieren](PWA-installieren)
-- [Anmeldung (Login)](Anmeldung-Login)
-- [Admin Login](Admin-Login)
-- [Admin-Seite (Verwaltung & API-Tokens)](Admin-Seite)
-- [Kopfzeilen-Benachrichtigungen](Kopfzeilen-Benachrichtigungen)
+**Administration**
 - [Einrichtung](Einrichtung)
-- [Datenbank Update](Datenbank-Update)
-- [Über](Über)
+- [Admin-Anmeldung](Admin-Login)
+- [Verwaltung und API-Tokens](Admin-Seite)
+- [Updates](Updates)
+- [Datenbank-Update](Datenbank-Update)
+
+**Sonstiges**
+- [Anmeldung](Anmeldung-Login)
+- [Menü und Hinweise](Kopfzeilen-Benachrichtigungen)
+- [PWA – Als App installieren](PWA-installieren)
+- [Über die App](Über)
 - [Changelog](Changelog)

@@ -1,66 +1,50 @@
-# Kopfzeilen-Benachrichtigungen
+# Menü und Hinweise
 
-In der **Kopfzeile** (Header) der Anwendung können neben dem Logo und dem Seitentitel verschiedene **Symbole** erscheinen. Diese weisen Sie auf wichtige Hinweise oder Aktionen hin.
-
----
-
-## Welche Symbole gibt es?
-
-### 1. Datenbank-Update (Glocke)
-
-**Wann erscheint es?**  
-Wenn ein **Datenbank-Update** aussteht – zum Beispiel nach dem Aktualisieren der Anwendung auf eine neue Version.
-
-**Bedeutung:**  
-Die Datenbank muss angepasst werden, damit alle Funktionen korrekt laufen.
-
-**Was tun?**  
-- Klicken Sie auf das Symbol.
-- Sie werden zur Seite [Datenbank Update](Datenbank-Update) weitergeleitet.
-- Führen Sie dort das Update durch.
+Eine Kopfzeile mit Symbolen gibt es seit Version 1.1.9 nicht mehr. Alle Seiten und Hinweise stehen jetzt im **Menü**.
 
 ---
 
-### 2. Neue Version verfügbar (Glocke mit Versionsnummer)
+## Wo ist das Menü?
 
-**Wann erscheint es?**  
-Wenn eine **neuere Version** der Anwendung auf GitHub verfügbar ist.
+- **Am Computer**: Das Menü steht links und zeigt alle Punkte.
+- **Auf Handys und in schmalen Fenstern**: Unten liegen **„Start“**, **„Flüge“**, **„Dienste“**, **„Piloten“** und **„Mehr“**. Unter **„Mehr“** finden Sie alle weiteren Punkte.
 
-**Bedeutung:**  
-Es gibt ein Update – neue Funktionen oder Fehlerbehebungen.
+<img src="images/handy-menue.png" alt="Geöffnetes Menü „Mehr“ auf dem Handy" width="300">
+
+---
+
+## Hinweise im Menü
+
+Ein farbiger Punkt weist auf ein Update hin. Auf dem Handy steht er auch an **„Mehr“**.
+
+### Datenbank-Update
+
+**Wann erscheint der Punkt?**
+Wenn die Datenbank noch an die installierte Version angepasst werden muss, zum Beispiel nach einem Update.
 
 **Was tun?**
-- **Als Admin**: Ein Klick führt Sie zum **Update-Tool** innerhalb der Anwendung, über das Sie das Update durchführen können.
-- **Als normaler Nutzer**: Ein Klick öffnet die GitHub-Seite mit den Releases in einem neuen Tab. Sie können die neue Version dort herunterladen; die eigentliche Installation muss ein Administrator vornehmen.
+Öffnen Sie die Seite [Datenbank-Update](Datenbank-Update). Ausführen kann es nur ein Admin.
+
+### Version … verfügbar
+
+**Wann erscheint der Punkt?**
+Wenn auf GitHub eine neuere Version der Anwendung veröffentlicht ist. Beta-Versionen werden nicht angezeigt.
+
+**Was tun?**
+- **Als Admin**: Ein Klick öffnet das **Update-Tool**. Lesen Sie vorher die Seite [Updates](Updates).
+- **Als normaler Nutzer**: Ein Klick öffnet die Version auf GitHub in einem neuen Tab. Installieren kann sie nur ein Admin.
 
 ---
 
-### 3. Admin-Icon (Schloss)
+## Weitere Menüpunkte
 
-**Wann erscheint es?**  
-Nur wenn Sie als **Admin** angemeldet sind.
-
-**Bedeutung:**  
-Sie können damit die Admin-Rechte wieder abgeben und zu einem normalen Benutzer wechseln.
-
-**Was tun?**  
-Klicken Sie auf das Symbol und bestätigen Sie den Wechsel. Details finden Sie unter [Admin Login](Admin-Login).
-
----
-
-### 4. Burgermenü (drei Striche)
-
-**Was ist das?**  
-Ein Menü-Button (meist auf Smartphones und Tablets sichtbar), mit dem Sie die Navigation ein- und ausblenden können.
-
----
-
-## Übersicht
-
-| Symbol | Bedeutung | Aktion |
-|--------|-----------|--------|
-| Glocke (ohne Text) | Datenbank-Update nötig | Zur Update-Seite gehen |
-| Glocke + Versionsnummer (z.B. „v1.1.0“) | Neue Version verfügbar | Admin: Update-Tool öffnen / Nutzer: GitHub öffnen |
-| Schloss | Als Admin angemeldet | Zu normalem Nutzer wechseln |
-
----
+| Menüpunkt | Bedeutung |
+|-----------|-----------|
+| **Verwaltung** | Nur für Admins, siehe [Verwaltung](Admin-Seite) |
+| **Als Admin anmelden** | Öffnet die [Admin-Anmeldung](Admin-Login) |
+| **Admin beenden** | Erscheint im Admin-Modus und gibt die Admin-Rechte wieder ab |
+| **Dunkle Ansicht** / **Helle Ansicht** | Wechselt die Darstellung. Ihr Browser merkt sich die Auswahl. Ohne Auswahl gilt die Einstellung Ihres Geräts |
+| **Hilfe** | Öffnet dieses Wiki |
+| **Über die App** | Projekt, Kontakt und [Changelog](Changelog), siehe [Über die App](Über) |
+| **Abmelden** | Meldet Sie vollständig ab |
+| **Einsatztagebuch** | Öffnet das Einsatztagebuch. Erscheint nur, wenn dessen Adresse [eingerichtet](Einrichtung) ist |

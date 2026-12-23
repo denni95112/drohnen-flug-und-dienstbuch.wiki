@@ -1,50 +1,46 @@
 # Dienstbuch
 
-Das **Dienstbuch** zeigt alle erfassten **Dienste, Einsätze und Verwaltungstermine** in einer Übersicht. Hier sehen Sie, was wann stattgefunden hat und wer dabei war.
+Das **Dienstbuch** zeigt alle erfassten **Dienste, Einsätze und Verwaltungstermine** eines Jahres. Sie öffnen es über den Menüpunkt **Dienste**.
 
----
-
-## Was wird angezeigt?
-
-Oben auf der Seite finden Sie eine **Übersicht** mit:
-
-- Anzahl der Ereignisse pro Typ (Dienst, Einsatz, Verwaltung)
-- Gesamtstunden pro Typ
-- Personenstunden pro Typ
-- Summen über alle Typen
-
-Darunter erscheint eine **Liste aller Einträge** mit:
-
-- Start- und Endzeit
-- Dauer
-- Typ (Dienst, Einsatz, Verwaltung)
-- Notizen
-- Anwesenheitsliste (aufklappbar)
+![Dienstbuch mit Jahresübersicht, angemeldet als Admin](images/dienstbuch.png)
 
 ---
 
 ## Jahr auswählen
 
-Über das Dropdown **„Jahr auswählen“** können Sie ein bestimmtes Jahr auswählen, um nur die Einträge dieses Jahres anzuzeigen.
+Über **„Jahr“** wählen Sie, welches Jahr angezeigt wird. Jahresübersicht und Liste richten sich danach.
 
 ---
 
-## Anwesenheitsliste anzeigen
+## Jahresübersicht
 
-Jeder Eintrag hat einen Bereich **„Anwesenheitsliste anzeigen“**. Ein Klick darauf zeigt, welche Piloten bei diesem Dienst/Einsatz anwesend waren.
+Die Tabelle zeigt für **Dienst**, **Einsatz** und **Verwaltung** sowie als **Summe**:
+
+| Spalte | Bedeutung |
+|--------|-----------|
+| **Anzahl** | Anzahl der Einträge |
+| **Gesamtstunden** | Dauer aller Einträge zusammen |
+| **Personenstunden** | Dauer jedes Eintrags mal Anzahl der Teilnehmer, zusammengezählt |
+
+Die Stunden sind Dezimalzahlen: 2,50 bedeutet 2 Stunden und 30 Minuten.
+
+---
+
+## Einträge
+
+Die Einträge sind nach Monaten gruppiert, die neuesten stehen oben. Neben dem Monat steht die Anzahl der Einträge. Jeder Eintrag zeigt:
+
+- Datum, Beginn, Ende und Dauer
+- Typ und Notizen
+- Anzahl der Teilnehmer. Ein Klick darauf, zum Beispiel auf **„5 Teilnehmer“**, zeigt die Namen.
+
+Über **„Dienst anlegen“** erfassen Sie einen neuen Eintrag, siehe [Dienst anlegen](Dienst-hinzufügen).
 
 ---
 
 ## Admin-Funktionen
 
-Als **Admin** können Sie:
+Als **Admin** (siehe [Admin Login](Admin-Login)) können Sie:
 
-- **Bearbeiten** – Start- und Endzeit, Typ, Notizen und Anwesenheitsliste ändern
-- **Löschen** – Einen Eintrag vollständig entfernen (nach Bestätigung)
-
----
-
-## Screenshots
-<img src="https://github.com/user-attachments/assets/cdb724cb-c733-47e9-9a4d-06b2c0c1bad4" alt="Screenshot Dienstbuch 1" style="max-width: 100%; height: auto;" />
-<img src="https://github.com/user-attachments/assets/9aafe604-86b2-43c5-b9db-6751baef6ff8" alt="Screenshot Dienstbuch 2" style="max-width: 100%; height: auto;" />
-
+- **Bearbeiten** – Beginn, Ende, Typ, Notizen und Teilnehmer ändern. Inzwischen deaktivierte Piloten bleiben als Teilnehmer erhalten, neu eintragen lassen sie sich nicht.
+- **Löschen** – Einen Eintrag nach einer Rückfrage endgültig entfernen.

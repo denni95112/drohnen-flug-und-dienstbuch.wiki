@@ -2,80 +2,87 @@
 
 Willkommen im Wiki zum **Drohnen-Flug-und-Dienstbuch**! Diese Anwendung unterstützt Drohnengruppen und BOS-Einheiten (Behörden und Organisationen mit Sicherheitsaufgaben) bei der Verwaltung von Flügen, Diensten und Einsätzen.
 
+> [!WARNING]
+> **Sie nutzen noch Version 1.1.8 oder älter?** Lesen Sie vor dem Update die Seite [Updates](Updates). Der alte Updater löscht die Datenbank, wenn sie im Programmordner liegt.
+
 ---
 
 ## Was ist das Drohnen-Flug-und-Dienstbuch?
 
 Das Drohnen-Flug-und-Dienstbuch ist eine Webanwendung, mit der Sie:
 
-- **Flüge dokumentieren** – Start und Landung mit Pilot, Drohne, Batterie und Standort erfassen
+- **Flüge dokumentieren** – Start und Landung mit Pilot, Drohne, Akku und Standort erfassen
+- **Simulator-Stunden eintragen** – Gemeinsame Simulatorzeit für mehrere Piloten, zählt als Flugzeit
 - **Dienste und Einsätze erfassen** – Übungen, Einsätze und Verwaltungstermine mit Teilnehmern eintragen
 - **Piloten im Blick behalten** – Sehen, wer die Mindestflugzeit erfüllt hat
 - **Standorte verwalten** – Flugstandorte mit GPS-Koordinaten anlegen
-- **Dokumente bereitstellen** – PDFs für alle Nutzer zugänglich machen (z.B. Merkblätter, Checklisten)
+- **Dokumente bereitstellen** – PDFs für alle Nutzer zugänglich machen (z. B. Merkblätter, Checklisten)
 
-Die Anwendung ist als **WebApp** nutzbar: Sie können sie im Browser öffnen oder auf dem Smartphone oder Tablet installieren und wie eine App verwenden.
+Sie können die Anwendung im Browser öffnen oder auf dem Smartphone, Tablet oder Computer [als App installieren](PWA-installieren).
+
+---
+
+## So sieht die Anwendung aus
+
+Am Computer steht das Menü links. Nach der Anmeldung sehen Sie das [Dashboard](Dashboard) mit allen Piloten:
+
+![Dashboard am Computer](images/dashboard.png)
+
+Auf dem Handy liegen die wichtigsten Seiten unten. Unter **„Mehr“** finden Sie alle weiteren. Die helle oder dunkle Ansicht richtet sich nach Ihrem Gerät und lässt sich im Menü umschalten.
+
+<img src="images/handy-dashboard.png" alt="Dashboard auf dem Handy, helle Ansicht" width="260"> <img src="images/handy-dashboard-dunkel.png" alt="Dashboard auf dem Handy, dunkle Ansicht" width="260"> <img src="images/handy-menue.png" alt="Geöffnetes Menü „Mehr“ auf dem Handy" width="260">
+
+Alle Menüpunkte erklärt die Seite [Menü und Hinweise](Kopfzeilen-Benachrichtigungen).
 
 ---
 
 ## Erste Schritte
 
-### Für neue Nutzer
-
-1. **Anmeldung** – Unter [Anmeldung (Login)](Anmeldung-Login) erfahren Sie, wie Sie sich einloggen.
-2. **Ersteinrichtung** – Wenn die Anwendung noch nicht eingerichtet ist, folgen Sie der [Einrichtung](Einrichtung).
-3. **Dashboard** – Nach dem Einloggen landen Sie auf dem [Dashboard](Dashboard), Ihrer zentralen Übersicht.
-
-### Für bestehende Nutzer
-
-- **Dashboard** – Starten und beenden Sie Flüge hier.
-- **Flugstandorte** – Legen Sie vor jedem Flugtag einen Standort an.
-- **Verwaltung** – Über das Menü „Verwaltung“ erreichen Sie alle weiteren Seiten (Dienste, Piloten, Drohnen, Dokumente).
+1. **Einrichten** – Ist die Anwendung noch nicht eingerichtet, folgen Sie der [Einrichtung](Einrichtung).
+2. **Anmelden** – Melden Sie sich mit dem gemeinsamen Passwort an, siehe [Anmeldung](Anmeldung-Login).
+3. **Drohnen und Piloten anlegen** – Unter [Drohnen](Drohnen-verwalten) und [Piloten](Piloten-verwalten).
+4. **Standort anlegen** – Legen Sie vor dem Flug unter [Standorte](Flugstandorte) den Flugstandort an.
+5. **Flug starten** – Auf dem [Dashboard](Dashboard) mit **„Flug starten“**.
 
 ---
 
 ## Übersicht der Seiten
 
-| Seite | Kurzbeschreibung |
-|-------|------------------|
-| [Dashboard](Dashboard) | Übersicht aller Piloten, Flüge starten und beenden |
-| [Flugstandorte](Flugstandorte) | Start- und Landeorte anlegen |
-| [Alle Flüge anzeigen](Alle-Flüge-anzeigen) | Vergangene Flüge durchsuchen und anzeigen |
-| [Akku-Übersicht](Akku-Übersicht) | Batterienutzung pro Drohne einsehen |
-| [Manueller Flugeintrag](Manueller-Flugeintrag) | Flug später manuell nachtragen |
-| [Piloten verwalten](Piloten-verwalten) | Piloten anlegen und bearbeiten |
-| [Drohnen verwalten](Drohnen-verwalten) | Drohnen anlegen und bearbeiten |
-| [Dienst hinzufügen](Dienst-hinzufügen) | Dienste, Einsätze und Verwaltungstermine anlegen |
-| [Dienstbuch](Dienstbuch) | Alle Dienste anzeigen und bearbeiten |
-| [Dokumente](Dokumente) | PDF-Dokumente hochladen und herunterladen |
-| [Admin Login](Admin-Login) | Als Admin anmelden, Rechte und Abmelden |
-| [Admin-Seite](Admin-Seite) | Verwaltung: Datenbank, Einstellungen, Logo, API-Tokens, Update-Tool |
-| [Kopfzeilen-Benachrichtigungen](Kopfzeilen-Benachrichtigungen) | Symbole in der Kopfzeile und ihre Bedeutung |
-| [Über](Über) | Informationen zum Projekt und zur Version |
-| [Datenbank Update](Datenbank-Update) | Datenbank-Updates nach Versionswechsel durchführen |
-| [Changelog](Changelog) | Änderungen und Updates der Anwendung |
-| [PWA – Als App installieren](PWA-installieren) | Anwendung als App auf dem Gerät installieren |
+| Menüpunkt | Wiki-Seite | Kurzbeschreibung |
+|-----------|------------|------------------|
+| Start | [Dashboard](Dashboard) | Übersicht aller Piloten, Flüge starten und beenden |
+| Flüge | [Alle Flüge anzeigen](Alle-Flüge-anzeigen) | Vergangene Flüge durchsuchen und anzeigen |
+| Flüge | [Manueller Flugeintrag](Manueller-Flugeintrag) | Flug nachtragen |
+| Dienste | [Dienstbuch](Dienstbuch) | Alle Dienste anzeigen und bearbeiten |
+| Dienste | [Dienst hinzufügen](Dienst-hinzufügen) | Dienste, Einsätze und Verwaltungstermine anlegen |
+| Piloten | [Piloten verwalten](Piloten-verwalten) | Piloten anlegen und bearbeiten |
+| Simulator | [Simulator-Stunden](Simulator-Stunden) | Simulatorzeit für mehrere Piloten eintragen |
+| Standorte | [Flugstandorte](Flugstandorte) | Start- und Landeorte anlegen |
+| Drohnen | [Drohnen verwalten](Drohnen-verwalten) | Drohnen anlegen und verwalten |
+| Akkus | [Akku-Übersicht](Akku-Übersicht) | Akkunutzung pro Drohne einsehen |
+| Dokumente | [Dokumente](Dokumente) | PDF-Dokumente hochladen und herunterladen |
+| Verwaltung | [Verwaltung](Admin-Seite) | Datenbank, Einstellungen, Logo und API-Tokens (nur Admins) |
+| Datenbank-Update | [Datenbank-Update](Datenbank-Update) | Datenbank nach einem Versionswechsel anpassen |
+| Als Admin anmelden | [Admin-Anmeldung](Admin-Login) | Rechte als Admin, Admin-Modus beenden |
+| Über die App | [Über die App](Über) | Projekt, Kontakt und Version |
+| Über die App | [Changelog](Changelog) | Änderungen aller Versionen |
+
+Weitere Themen: [Anmeldung](Anmeldung-Login), [Einrichtung](Einrichtung), [Updates](Updates), [Menü und Hinweise](Kopfzeilen-Benachrichtigungen), [PWA – Als App installieren](PWA-installieren)
 
 ---
 
 ## Tipps für die Nutzung
 
-- **Flugstandorte**: Es werden nur Standorte vom **aktuellen Tag** im Dashboard angezeigt. Legen Sie den Standort also am Flugtag an.
-- **Einsatzdoku**: Wenn Sie das **Drohnen-Einsatztagebuch** nutzen, kann es Flüge und Standorte per API übernehmen. In der [Admin-Seite](Admin-Seite) unter „API-Tokens“ einen Token erstellen und im Einsatztagebuch eintragen.
-- **Admin-Passwort**: Mit dem Admin-Passwort haben Sie mehr Rechte – z.B. [Admin-Seite](Admin-Seite) (Datenbank, Einstellungen, API-Tokens), Dienste und Flüge bearbeiten oder löschen, Dokumente hochladen.
-- **WebApp installieren**: Unter [PWA – Als App installieren](PWA-installieren) erfahren Sie, wie Sie die Anwendung auf dem Smartphone oder Tablet wie eine App einrichten (Chrome, Firefox, Safari).
-
----
-
-## Screenshots
-
-*(Screenshots können hier eingefügt werden.)*
+- **Flugstandorte**: Beim Start eines Fluges stehen die Standorte der **letzten 7 Tage** zur Auswahl.
+- **Einsatztagebuch**: Das [Drohnen-Einsatztagebuch](https://github.com/denni95112/drohnen-einsatztagebuch) kann Piloten, Drohnen und Standorte aus dem Flug- und Dienstbuch übernehmen und Flüge dorthin übertragen. Erstellen Sie dafür in der [Verwaltung](Admin-Seite) einen API-Token und tragen Sie ihn im Einsatztagebuch ein.
+- **Admin-Passwort**: Damit bearbeiten und löschen Sie Flüge und Dienste, laden Dokumente hoch und öffnen die [Verwaltung](Admin-Seite).
+- **Sicherung**: Laden Sie in der [Verwaltung](Admin-Seite) regelmäßig die Datenbank herunter.
 
 ---
 
 ## Hilfe und Kontakt
 
-Bei Fragen zum Projekt:
+Der Menüpunkt **„Hilfe“** in der Anwendung öffnet dieses Wiki. Bei Fragen zum Projekt:
 
 - **Website**: [https://open-drone-tools.de/](https://open-drone-tools.de/)
 - **E-Mail**: info@open-drone-tools.de

@@ -1,50 +1,48 @@
-# Admin Login
+# Admin-Anmeldung
 
-Mit dem **Admin-Login** wechseln Sie von einem normalen Nutzer zu einem Administrator. Als Admin haben Sie erweiterte Rechte: Sie können Dienste und Flüge bearbeiten oder löschen, Dokumente hochladen, Standorte bearbeiten, die **[Admin-Seite](Admin-Seite)** (Datenbank, Einstellungen, Logo, API-Tokens) nutzen und das Update-Tool ausführen.
-
----
-
-## Wie melde ich mich als Admin an?
-
-1. Öffnen Sie das Menü **Verwaltung** (über das Burgermenü auf dem Handy oder direkt in der Navigation).
-2. Klicken Sie auf **„Admin“**.
-3. Ein Fenster (Modal) öffnet sich mit einem Passwortfeld.
-4. Geben Sie Ihr **Admin-Passwort** ein. Dieses wurde bei der [Einrichtung](Einrichtung) festgelegt und ist vom normalen WebApp-Passwort getrennt.
-5. Klicken Sie auf **„Als Admin anmelden“**.
-
-Nach erfolgreicher Anmeldung wird die Seite neu geladen. Sie erkennen den Admin-Modus daran, dass neben dem Seitentitel **„- Admin“** steht.
+Mit der **Admin-Anmeldung** erhalten Sie zusätzliche Rechte. Sie brauchen dafür das **Admin-Passwort**. Es wird bei der [Einrichtung](Einrichtung) festgelegt und ist vom Anmelde-Passwort getrennt.
 
 ---
 
-## Das Admin-Icon im Header
+## Als Admin anmelden
 
-Wenn Sie als Admin angemeldet sind, erscheint oben rechts ein **Schloss-Symbol** (Schloss-Icon) neben den anderen Symbolen.
+1. [Melden Sie sich an](Anmeldung-Login).
+2. Klicken Sie im Menü auf **„Als Admin anmelden“**. Auf dem Handy finden Sie den Punkt unter **„Mehr“**.
+3. Geben Sie das **Admin-Passwort** ein.
+4. Klicken Sie auf **„Als Admin anmelden“**.
 
-**Was bewirkt das Symbol?**
+![Fenster „Als Admin anmelden“](images/admin-anmelden.png)
 
-- Ein Klick darauf öffnet ein Fenster mit der Frage: *„Möchten Sie wirklich zu einem normalen Benutzer zurückwechseln?“*
-- Mit **„Zu normalem Benutzer wechseln“** beenden Sie die Admin-Sitzung.
-- Danach haben Sie wieder nur die Rechte eines normalen Nutzers – Sie bleiben aber eingeloggt (mit dem WebApp-Passwort).
+Die Seite wird danach neu geladen. Sie erkennen den Admin-Modus am Menü: Dort stehen jetzt **„Verwaltung“** und **„Admin beenden“**.
 
 ---
 
-## Admin wieder verlassen (Logout vom Admin)
+## Was dürfen nur Admins?
 
-Es gibt zwei Wege:
+| Bereich | Nur als Admin |
+|---------|---------------|
+| [Flüge](Alle-Flüge-anzeigen) | Bearbeiten und löschen |
+| [Dienste](Dienstbuch) | Bearbeiten und löschen |
+| [Standorte](Flugstandorte) | Bearbeiten |
+| [Dokumente](Dokumente) | Hochladen und löschen |
+| [Verwaltung](Admin-Seite) | Datenbank, Einstellungen, Logo und API-Tokens |
+| [Updates](Updates) | Neue Version installieren |
+| [Datenbank-Update](Datenbank-Update) | Ausführen |
 
-1. **Über das Schloss-Icon** – Klicken Sie auf das Schloss-Symbol in der Kopfzeile und bestätigen Sie den Wechsel.
-2. **Über Abmelden** – Ein Klick auf **„Logout“** im Menü meldet Sie vollständig ab (auch vom normalen Benutzer).
+---
+
+## Admin-Modus beenden
+
+1. Klicken Sie im Menü auf **„Admin beenden“**.
+2. Bestätigen Sie mit **„Admin-Modus beenden“**.
+
+Sie bleiben angemeldet, können aber keine Admin-Funktionen mehr nutzen. Mit **„Abmelden“** im Menü melden Sie sich vollständig ab.
 
 ---
 
 ## Hinweise
 
-- **Falsches Passwort**: Bei einem falschen Admin-Passwort erscheint eine Fehlermeldung. Nach **drei Fehlversuchen** wird die Admin-Anmeldung für etwa 30 Minuten blockiert.
-- **Passwort vergessen**: Das Admin-Passwort wird bei der Einrichtung gesetzt. Bei Verlust muss die Konfigurationsdatei angepasst werden.
-
----
-
-## Screenshots
-<img src="https://github.com/user-attachments/assets/81a0b43a-ed5d-49ed-bbc7-fef761010d5b" alt="Screenshot Admin Login" style="max-width: 100%; height: auto;" />
-
-
+- **Dauer**: Die 30 Tage der [Anmeldung](Anmeldung-Login) gelten nicht für den Admin-Modus. Steht im Menü wieder „Als Admin anmelden“, geben Sie das Admin-Passwort erneut ein.
+- **Falsches Passwort**: Nach **drei Fehlversuchen** innerhalb von 30 Minuten sperrt der nächste Versuch die Admin-Anmeldung für **45 Minuten**, auch mit dem richtigen Passwort. Die Sperre gilt für die IP-Adresse.
+- **Passwort ändern**: In der [Verwaltung](Admin-Seite) unter „Einstellungen“.
+- **Passwort vergessen**: Das Admin-Passwort lässt sich nur auf dem Server zurücksetzen. Die Schritte stehen unter [Anmeldung](Anmeldung-Login#passwort-auf-dem-server-zurücksetzen).

@@ -1,66 +1,97 @@
-# Admin-Seite (Verwaltung & API-Tokens)
+# Verwaltung und API-Tokens
 
-Die **Admin-Seite** ist die zentrale Verwaltungsoberfläche für Administratoren. Sie ist nur nach [Admin-Login](Admin-Login) erreichbar und bietet Zugriff auf Datenbank, Einstellungen, Logo, **API-Tokens** und weitere Verwaltungstools.
-
----
-
-## Wo finde ich die Admin-Seite?
-
-1. Als [Admin anmelden](Admin-Login).
-2. Im Menü **Verwaltung** (oder über die Navigation) auf **„Admin“** klicken – in vielen Setups öffnet sich zuerst das Admin-Login-Modal; nach erfolgreicher Anmeldung können Sie zur Admin-Seite navigieren (z. B. über einen Link „Admin“ oder „Verwaltung“ im Menü).
-3. Direkt: `pages/admin.php` (z. B. `http://ihre-domain/pages/admin.php`).
+In der **Verwaltung** sichern Sie die Datenbank, ändern Name, Passwörter und Logo und erstellen **API-Tokens**. Die Seite ist nur für Admins sichtbar.
 
 ---
 
-## Bereiche der Admin-Seite
+## Wo finde ich die Verwaltung?
 
-### Datenbank
+1. Melden Sie sich [als Admin an](Admin-Login).
+2. Klicken Sie im Menü auf **„Verwaltung“**. Auf dem Handy finden Sie den Punkt unter **„Mehr“**.
 
-- **Datenbank herunterladen** – Sichern Sie die SQLite-Datei als Backup (z. B. `flug-dienstbuch_backup_YYYY-MM-DD_HHMMSS.sqlite`).
-- **Datenbank hochladen** – Ersetzen Sie die aktuelle Datenbank durch eine hochgeladene Datei (.sqlite, .db). Achtung: Alle bestehenden Daten werden überschrieben.
-- **Datenbank neu anlegen** – Falls keine Datenbank existiert: Weiterleitung zum Setup, um eine neue Datenbank anzulegen.
-- **Datenbank löschen** – Entfernt die Datenbankdatei (mit Bestätigung). Alle Daten gehen verloren.
+![Verwaltung](images/verwaltung.png)
 
-### Einstellungen
+---
 
-- **Name der Einheit** – Der Anzeigename in der Kopfzeile („Navigations-Titel“). Änderung wirkt sofort.
-- **Admin-Passwort ändern** – Neues Passwort für den Admin-Login setzen.
-- **Anmelde-Passwort ändern** – Neues gemeinsames Passwort für alle Nutzer setzen.
+## Datenbank
 
-### Logo
+- **Datenbank herunterladen** – Speichert eine Sicherung, z. B. `flug-dienstbuch_backup_2026-12-23_142400.sqlite`. Bewahren Sie sie außerhalb des Servers auf.
+- **Datenbank hochladen** – Spielt eine Sicherung ein (`.sqlite` oder `.db`) und **ersetzt alle Daten**. Die Anwendung prüft die Datei vorher. Ist sie keine gültige Datenbank dieser App, wird nichts geändert. Auch die API-Tokens haben danach den Stand der Sicherung.
+- **Datenbank löschen** – Löscht nach einer Rückfrage alle Daten, z. B. Flüge, Dienste, Piloten und Drohnen, auch die API-Tokens. Laden Sie vorher eine Sicherung herunter.
+- **Datenbank neu anlegen** – Erscheint nur, wenn es keine Datenbank gibt, und legt eine leere an.
 
-- **Logo hochladen** – Neues Logo auswählen und speichern (z. B. für Kopfzeile oder PWA). Erlaubte Formate: JPEG, PNG, GIF, SVG, WebP.
-- **Logo löschen** – Aktuelles Logo entfernen (mit Bestätigung).
+> [!NOTE]
+> Die Sicherung enthält nur die Datenbank. [Dokumente](Dokumente) und Dateien zu Standorten liegen verschlüsselt im Ordner `uploads/`, der Schlüssel dazu steht in `config/config.php`. Sichern Sie beides zusätzlich auf dem Server.
 
-### API-Tokens
+---
 
-API-Tokens ermöglichen den **Zugriff auf die API ohne Anmeldung im Browser** – z. B. für das [Drohnen-Einsatztagebuch](https://github.com/denni95112/drohnen-einsatztagebuch), das Piloten, Drohnen und Flugstandorte per API abrufen und Flüge übertragen kann.
+## Einstellungen
 
-- **Neuer Token erstellen**
-  - **Name** – Bezeichnung (z. B. „Einsatztagebuch“), Pflichtfeld.
-  - **Ablauf (optional)** – Datum/Uhrzeit, bis wann der Token gültig ist. Leer = kein Ablauf.
-  - Nach „Token erstellen“ wird der **Token-Wert nur einmal** angezeigt. Ihn kopieren und sicher aufbewahren – er wird später nicht wieder angezeigt.
+- **Name der Einheit** – Steht im Menü und auf der Anmeldeseite.
+- **Neues Anmelde-Passwort** – Gilt für alle Nutzer. Danach müssen sich alle anderen Geräte neu anmelden.
+- **Neues Admin-Passwort** – Gilt ab der nächsten [Admin-Anmeldung](Admin-Login).
 
-- **Vorhandene Tokens**
-  - Tabelle mit: Name, Erstellt, Zuletzt genutzt, Läuft ab, Status (aktiv/abgelaufen).
-  - **Token widerrufen** – Macht einen Token sofort ungültig (z. B. bei Verlust oder bei Wechsel der Integration).
+---
 
-**Verwendung des Tokens (z. B. im Einsatztagebuch):**  
-API-URL = Basis-URL Ihres Flug-Dienstbuchs (z. B. `https://mein-server.de/flug-dienstbuch`). Token im Einsatztagebuch unter Einrichtung oder Administration eintragen. Die API erwartet den Token im Header: `Authorization: Bearer <token>`.
+## Logo
 
-### Weitere Verwaltung
+Das Logo erscheint im Menü am Computer und auf der Anmeldeseite.
 
-- **Update-Tool öffnen** – Link zum integrierten Updater.
-- **Changelog** – Änderungshistorie der Anwendung.
-- **Über** – Projekt- und Versionsinformationen.
-- **Datenbank-Update** – Migrationen ausführen (z. B. nach einem Software-Update).
+- **Logo hochladen** – Erlaubt sind JPEG, PNG, GIF, SVG und WebP. Ein vorhandenes Logo wird ersetzt.
+- **Logo löschen** – Entfernt das Logo nach einer Rückfrage.
+
+Das Symbol der [installierten App](PWA-installieren) ändert sich dadurch nicht.
+
+---
+
+## API-Tokens
+
+Mit einem API-Token greift ein anderes Programm **ohne Anmeldung** auf die Daten zu, zum Beispiel das [Drohnen-Einsatztagebuch](https://github.com/denni95112/drohnen-einsatztagebuch).
+
+![API-Tokens](images/api-tokens.png)
+
+### Token erstellen
+
+1. Geben Sie unter **„Name des Tokens“** eine Bezeichnung ein, z. B. „Einsatztagebuch“.
+2. Tragen Sie bei Bedarf unter **„Gültig bis (leer = unbegrenzt)“** Datum und Uhrzeit ein.
+3. Klicken Sie auf **„Token erstellen“**.
+4. Klicken Sie auf **„Token kopieren“** und bewahren Sie den Token sicher auf. Er wird **nur einmal** angezeigt.
+
+### Vorhandene Tokens
+
+Die Tabelle zeigt Name, Status, Erstellt, Zuletzt genutzt und Gültig bis.
+
+| Status | Bedeutung |
+|--------|-----------|
+| **Aktiv** | Der Token funktioniert |
+| **Abgelaufen** | Das Datum unter „Gültig bis“ ist vorbei |
+| **Widerrufen** | Der Token wurde von einem Admin gesperrt |
+
+Mit **„Widerrufen“** sperren Sie einen Token nach einer Rückfrage sofort und endgültig, zum Beispiel bei Verlust.
+
+### Einsatztagebuch verbinden
+
+1. Öffnen Sie im Einsatztagebuch die Verwaltung.
+2. Tragen Sie unter **„Verbindung zum Flug- und Dienstbuch“** bei **„Adresse“** die Adresse Ihres Flug- und Dienstbuchs ein, z. B. `https://mein-server.de/flug-dienstbuch`.
+3. Fügen Sie den Token bei **„API-Token“** ein.
+4. Prüfen Sie die Verbindung mit **„Verbindung testen“** und klicken Sie auf **„Verbindung speichern“**.
+
+Personal, Drohnen und Flugstandorte kommen danach aus dem Flug- und Dienstbuch, Flüge werden dorthin übertragen.
+
+Eigene Programme senden den Token im Header `Authorization: Bearer <token>`.
+
+---
+
+## Weitere Verwaltung
+
+- **Update-Tool** – Neue Version suchen und installieren, siehe [Updates](Updates)
+- **Datenbank-Update** – Datenbank an die installierte Version anpassen, siehe [Datenbank-Update](Datenbank-Update)
+- **Changelog** – Änderungen aller Versionen, siehe [Changelog](Changelog)
+- **Über die App** – Autor, Kontakt und Lizenz, siehe [Über die App](Über)
 
 ---
 
 ## Hinweise
 
-- **Nur für Admins**: Die Admin-Seite ist nur sichtbar und erreichbar, wenn Sie als Admin angemeldet sind.
-- **Token-Sicherheit**: API-Tokens haben dieselben Rechte wie ein angemeldeter Admin (je nach API). Token geheim halten und bei Verdacht widerrufen.
-- **Backup**: Vor Datenbank-Upload oder -Löschung empfiehlt sich ein Download der aktuellen Datenbank als Backup.
-
----
+- **Token geheim halten**: Wer einen Token hat, kann Daten lesen, anlegen und löschen, auch Flüge und Dienste. Widerrufen Sie ihn, wenn er in falsche Hände geraten sein könnte.
+- **Dateigröße**: Wie groß eine hochgeladene Datei sein darf, legt der Server fest (`upload_max_filesize` und `post_max_size` in der `php.ini`).

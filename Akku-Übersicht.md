@@ -1,6 +1,8 @@
-# Akku-Übersicht
+# Akkus
 
-Die **Akku-Übersicht** zeigt, wie oft welche **Batterien** pro Drohne genutzt wurden und wie viele Flugstunden pro Drohne insgesamt geflogen wurden.
+Unter **Akkus** sehen Sie, wie oft jeder Akku geflogen wurde und wie lange jede Drohne insgesamt in der Luft war.
+
+![Akkus und Flugzeit je Drohne](images/akkus.png)
 
 ---
 
@@ -9,25 +11,22 @@ Die **Akku-Übersicht** zeigt, wie oft welche **Batterien** pro Drohne genutzt w
 Für jede Drohne sehen Sie:
 
 - **Name der Drohne**
-- **Gesamte Flugzeit** – Wie lange mit dieser Drohne insgesamt geflogen wurde (in Stunden und Minuten)
-- **Batterienutzung** – Welche Batterienummer wie oft verwendet wurde (Anzahl der Nutzungen)
+- **Flugzeit** – Die gesamte Zeit aller beendeten Flüge, zum Beispiel „45 min“ oder „3:02 h“ (Stunden und Minuten)
+- **Akkus** – Jede Akku-Nummer mit der Anzahl ihrer Flüge
+
+Gezählt werden alle erfassten Flüge, nicht nur die des laufenden Jahres.
 
 ---
 
 ## Wofür ist das nützlich?
 
-- **Batteriewechsel planen**: Sie erkennen, welche Akkus besonders häufig genutzt werden und wann ein Austausch sinnvoll sein könnte.
-- **Flugstunden pro Drohne**: Sie sehen auf einen Blick, wie viele Stunden auf jeder Drohne geflogen wurde.
+- **Akkutausch planen**: Sie erkennen, welche Akkus besonders häufig genutzt werden.
+- **Flugzeit pro Drohne**: Sie sehen auf einen Blick, wie lange jede Drohne geflogen ist.
 
 ---
 
-## Hinweis
+## Hinweise
 
-Die Daten basieren auf den erfassten Flügen. Es werden nur Flüge gezählt, die vollständig erfasst wurden (mit Start- und Endzeit).
-
----
-
-## Screenshots
-<img src="https://github.com/user-attachments/assets/f956ffd1-f48f-41b9-81b5-65b752a7cd77" alt="Screenshot Akku-Übersicht" style="max-width: 100%; height: auto;" />
-
-
+- Ein laufender Flug zählt beim Akku sofort mit, bei der Flugzeit erst nach dem Ende.
+- Die Akkus werden **pro Drohne** gezählt. Akku 1 der einen Drohne und Akku 1 der anderen sind also zwei verschiedene Einträge.
+- Beim **Simulator** steht „Ohne Akku“. Eine gemeinsame [Simulatorzeit](Simulator-Stunden) mehrerer Piloten zählt hier nur einmal.

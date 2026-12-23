@@ -1,65 +1,71 @@
-# Flugstandorte
+# Standorte
 
-Die Seite **Flugstandorte** dient dazu, **Start- und Landeorte** anzulegen. Diese Orte können Sie dann beim Flugstart im [Dashboard](Dashboard) auswählen.
+Unter **Standorte** legen Sie die **Start- und Landeorte** an. Beim Flugstart im [Dashboard](Dashboard) wählen Sie einen davon aus.
+
+![Liste der Standorte, angemeldet als Admin](images/standorte.png)
 
 ---
 
-## Warum Flugstandorte?
+## Wann muss ein Standort angelegt sein?
 
-- Jeder Flug soll einem Ort zugeordnet werden können.
-- Im [Dashboard](Dashboard) werden nur Standorte vom **aktuellen Tag** angezeigt – so bleibt die Auswahl übersichtlich.
-- Die GPS-Koordinaten werden gespeichert und können später in [Alle Flüge anzeigen](Alle-Flüge-anzeigen) genutzt werden (z.B. Anzeige in Google Maps).
+- Beim **Flugstart** im [Dashboard](Dashboard) stehen die Standorte der **letzten 7 Tage** zur Auswahl.
+- Beim [Nachtragen eines Flugs](Manueller-Flugeintrag) stehen die Standorte zur Auswahl, die **am Tag des Flugs** angelegt wurden und höchstens 7 Tage alt sind.
+
+Für einen Ort, an dem Sie später wieder fliegen, legen Sie den Standort deshalb neu an.
 
 ---
 
 ## Einen neuen Standort anlegen
 
-1. Geben Sie einen **Standortnamen** oder eine **Adresse** ein.
-2. Tragen Sie **Breiten- und Längengrad** ein – oder nutzen Sie die Schaltfläche **„Position automatisch setzen“**:
-   - Auf dem Smartphone oder Tablet fragt der Browser nach der Erlaubnis für den Standort.
-   - Dann werden die GPS-Koordinaten automatisch eingetragen.
-3. Optional können Sie eine **Beschreibung** ergänzen (z.B. „Übungsgelände Feuerwehrhaus“).
-4. Aktivieren Sie die Checkbox **„Ist ein Übungsflug“**, wenn es sich um einen Übungs- oder Dienststandort handelt. Deaktivieren Sie sie für Einsatzorte.
-5. Klicken Sie auf **„Standort hinzufügen“**.
+1. Klicken Sie auf **„Standort anlegen“**.
+2. Geben Sie den **Namen des Standorts** ein.
+3. Klicken Sie auf **„Meine Position übernehmen“** oder tragen Sie **Breitengrad** und **Längengrad** von Hand ein. Beide Angaben sind Pflicht.
+4. Ergänzen Sie bei Bedarf eine **Beschreibung**.
+5. Der Haken bei **„Übungsflug“** ist gesetzt. Entfernen Sie ihn bei einem Einsatz.
+6. Klicken Sie auf **„Standort anlegen“**.
+
+![Dialog „Standort anlegen“](images/standort-anlegen.png)
+
+### Position übernehmen
+
+- Der Browser fragt nach der Erlaubnis für den Standort.
+- Die Suche dauert bis zu 30 Sekunden. Danach steht unter der Schaltfläche, wie genau die Position ist.
+- Die Funktion arbeitet nur, wenn Sie die App über **HTTPS** aufrufen.
+- Wird keine Position gefunden, versuchen Sie es im Freien noch einmal oder tragen Sie die Koordinaten von Hand ein.
 
 ---
 
 ## Vorhandene Standorte
 
-In der Tabelle sehen Sie alle angelegten Standorte mit:
+Die Liste zeigt die neuesten Standorte zuerst, jeweils mit:
 
-- Standortname
-- Breiten- und Längengrad
+- Name und Kennzeichnung **Einsatz** oder **Übung**
 - Beschreibung
-- Erstellungsdatum
-- Ob es ein Einsatz- oder Übungsstandort ist
+- Datum und Uhrzeit, Position und ID
 
-### Filter
-
-Über **„Nur Einsätze anzeigen“** können Sie die Liste auf Einsatzstandorte beschränken.
-
-### Admin-Funktionen
-
-Als **Admin** können Sie:
-
-- Standorte **bearbeiten** (Name, Beschreibung, Datum, Übung/Einsatz)
-- Standorte **löschen**
+Mit **„Nur Einsätze“** blenden Sie die Übungen aus. **„Karte“** öffnet die Position in Google Maps.
 
 ---
 
-### Datenablage
-- **Dateien** zu Standorten hochladen (z.B. Karten, Genehmigungen, Protokolle)
-- Dateien wieder **herunterladen**
+## Datei zu einem Standort
 
-## Hinweise
+Zu jedem Standort können Sie **eine Datei** ablegen, zum Beispiel eine Karte oder Genehmigung.
 
-- **Tagesaktuell**: Im Dashboard erscheinen nur Standorte vom aktuellen Tag. Legen Sie den Standort also am Flugtag an.
-- **GPS**: Die automatische Standortbestimmung funktioniert am besten im Freien oder in der Nähe eines Fensters.
+1. Klicken Sie beim Standort auf **„Datei hochladen“** und wählen Sie die Datei.
+2. Bestätigen Sie die Rückfrage.
+
+Danach steht an dieser Stelle **„Datei herunterladen“**.
+
+- Erlaubt sind PDF, JPG, PNG, GIF, DOC und DOCX mit höchstens **10 MB**.
+- Ohne Anpassung nimmt PHP nur Dateien bis 2 MB an. Wie der Betreiber des Servers das ändert, steht unter [Dokumente](Dokumente).
+- Die Datei wird verschlüsselt gespeichert.
+- Eine hochgeladene Datei lässt sich **nicht mehr ersetzen**.
 
 ---
 
-## Screenshots
-<img src="https://github.com/user-attachments/assets/56e08a5b-ae91-485b-97e3-180cfe8a4a63" alt="Screenshot Flugstandorte 1" style="max-width: 100%; height: auto;" />
-<img src="https://github.com/user-attachments/assets/77d45a21-3948-4dd2-a76c-b2a37dc7ca51" alt="Screenshot Flugstandorte 2" style="max-width: 100%; height: auto;" />
+## Bearbeiten und löschen
 
-
+| Aktion | Wer | Hinweis |
+|--------|-----|---------|
+| **Bearbeiten** | Nur Admins | Name, Beschreibung, „Angelegt am“ und „Übungsflug“. Die Position lässt sich nicht ändern, legen Sie dafür einen neuen Standort an. |
+| **Löschen** | Alle Nutzer | Nur möglich, wenn für den Standort keine Flüge eingetragen sind. Eine hochgeladene Datei wird mit gelöscht. |

@@ -1,20 +1,20 @@
-# Über
+# Über die App
 
-Die Seite **Über** informiert über das Projekt und die Anwendung.
+Die Seite **„Über die App“** informiert über das Projekt und die installierte Version. Sie öffnen sie über das Menü, auf dem Handy unter **„Mehr“**.
+
+![Über die App](images/ueber.png)
 
 ---
 
 ## Was finden Sie dort?
 
-- **Autor** – Dennis Bögner, mit Link zum GitHub-Profil
-- **Projekt** – Website und E-Mail für Kontakt
-- **Version** – Aktuelle Version der Anwendung und Link zum [Changelog](Changelog)
-- **Verwandte Projekte** – Links zu:
-  - Drohnen-Einsatztagebuch
-  - Drohnen-Flug-und-Dienstbuch (dieses Projekt)
-  - Drone Mission Mapper (in Planung)
-- **Lizenz** – MIT-Lizenz (Open Source)
-- **Unterstützung** – Option, den Entwickler finanziell zu unterstützen
+- **Version** – Installierte Version und die Schaltfläche **„Changelog ansehen“**, siehe [Changelog](Changelog)
+- **Projekt und Kontakt** – Autor Dennis Bögner, Website, E-Mail, GitHub-Profil und ein Link für Spenden
+- **Verwandte Projekte** – Links zu GitHub:
+  - Drohnen-Einsatztagebuch: Einsatzdokumentation für BOS-Drohneneinheiten
+  - Drohnen-Flug-und-Dienstbuch (diese App)
+  - Drone Mission Mapper: Drohneneinsätze auf OpenStreetMap darstellen, zurzeit als Beta
+- **Lizenz** – MIT License (Open Source)
 
 ---
 
@@ -22,5 +22,3 @@ Die Seite **Über** informiert über das Projekt und die Anwendung.
 
 - **Website**: https://open-drone-tools.de/
 - **E-Mail**: info@open-drone-tools.de
-
----

@@ -1,42 +1,37 @@
 # Dokumente
 
-Auf der Seite **Dokumente** können Sie **PDF-Dateien** bereitstellen, die alle angemeldeten Nutzer einsehen und herunterladen können. Beispiele: Merkblätter, Checklisten, Betriebsanleitungen.
+Unter **Dokumente** stellen Admins **PDF-Dateien** bereit, die alle angemeldeten Nutzer ansehen und herunterladen können, zum Beispiel Merkblätter, Checklisten oder Betriebsanleitungen.
+
+![Liste der Dokumente, angemeldet als Admin](images/dokumente.png)
 
 ---
 
 ## Was kann ich mit Dokumenten machen?
 
-### Alle Nutzer
-
-- **Dokumente durchsuchen** – Über das Suchfeld können Sie nach Dateiname oder Beschreibung suchen
-- **Dokumente ansehen** – PDFs direkt im Browser öffnen (Vorschau)
-- **Dokumente herunterladen** – PDFs auf das Gerät speichern
-
-### Admins zusätzlich
-
-- **Dokumente hochladen** – Neue PDF-Dateien hinzufügen
-- **Dokumente löschen** – Nicht mehr benötigte Dokumente entfernen
+| Aktion | Wer | Erklärung |
+|--------|-----|-----------|
+| **Suchen** | Alle Nutzer | Sucht in Dateiname und Beschreibung |
+| **Vorschau** | Alle Nutzer | Öffnet das PDF in einem neuen Tab |
+| **Herunterladen** | Alle Nutzer | Speichert das PDF auf dem Gerät |
+| **Dokument hochladen** | Nur Admins | Fügt eine neue PDF-Datei hinzu |
+| **Löschen** | Nur Admins | Entfernt das Dokument nach einer Rückfrage endgültig |
 
 ---
 
 ## Dokument hochladen (Admin)
 
-1. Wählen Sie eine **PDF-Datei** aus (nur PDF ist erlaubt).
-2. Geben Sie optional eine **Beschreibung** ein – das hilft beim Suchen.
-3. Klicken Sie auf **„Dokument hochladen“**.
+1. Melden Sie sich als Admin an, siehe [Admin Login](Admin-Login).
+2. Klicken Sie auf **„Dokument hochladen“**.
+3. Wählen Sie eine **PDF-Datei** mit höchstens **10 MB** aus.
+4. Geben Sie bei Bedarf eine **Beschreibung** ein. Sie erleichtert die Suche.
+5. Klicken Sie im Dialog auf **„Dokument hochladen“**.
 
-Die Datei wird verschlüsselt gespeichert und steht allen Nutzern zur Verfügung.
+![Dialog „Dokument hochladen“](images/dokument-hochladen.png)
 
 ---
 
 ## Hinweise
 
-- Es werden nur **PDF-Dateien** unterstützt.
-- Die Dokumente werden sicher auf dem Server gespeichert (verschlüsselt).
-
----
-
-## Screensh
-<img src="https://github.com/user-attachments/assets/a4656725-980b-465a-ba61-2bdeb1e0f994" alt="Screenshot Dokumente" style="max-width: 100%; height: auto;" />
-ots
-
+- Die Dateien werden **verschlüsselt** auf dem Server gespeichert.
+- Ohne Anpassung nimmt PHP nur Dateien bis 2 MB an. Für Dateien bis 10 MB setzt der Betreiber des Servers in der `php.ini` zum Beispiel `upload_max_filesize = 10M` und `post_max_size = 12M`.
+- Ein Dokument lässt sich nicht ändern. Laden Sie die neue Fassung hoch und löschen Sie die alte.

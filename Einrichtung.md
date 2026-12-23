@@ -1,37 +1,67 @@
 # Einrichtung
 
-Die **Einrichtung** erscheint automatisch, wenn die Anwendung zum ersten Mal gestartet wird und noch keine Konfiguration vorhanden ist. Sie müssen sie nur **einmal** durchführen.
+Die **Einrichtung** erscheint beim ersten Aufruf der Anwendung, solange die Datei `config/config.php` fehlt. Sie führen sie **einmal** durch. Danach ist die Seite gesperrt.
 
 ---
 
-## Wann wird die Einrichtung angezeigt?
+## Voraussetzungen
 
-- Beim ersten Start der Anwendung
-- Wenn die Konfigurationsdatei noch nicht existiert
+- PHP 7.4 oder neuer mit der Erweiterung **SQLite3**
+- Für das [Update-Tool](Updates) zusätzlich die PHP-Erweiterung **zip**
+- Der Webserver braucht Schreibrechte im Ordner der Anwendung und im Ordner der Datenbank
 
 ---
 
 ## Welche Angaben sind nötig?
 
+Alle Felder ohne den Zusatz „optional“ sind Pflichtfelder.
+
+### Eure Einheit
+
 | Feld | Erklärung |
 |------|-----------|
-| **Logo** (optional) | Ein Bild, das oben in der Navigation angezeigt wird (z.B. Ihr Vereins- oder Feuerwehrlogo). Erlaubt: JPEG, PNG, GIF, SVG, WebP (max. 2 MB) |
-| **WebApp Name** | Vollständiger Name Ihrer Anwendung, z.B. „Drohnendashboard Feuerwehr Musterstadt“ |
-| **Short Name** | Kurzer Name, der unter dem App-Icon erscheint, wenn die WebApp installiert wird (z.B. „DB F Musterstadt“) |
-| **Navigations-Titel** | Wird in der Kopfzeile angezeigt, oft identisch mit dem WebApp-Namen |
-| **WebApp Passwort** | Das gemeinsame Passwort für alle Nutzer zum Einloggen |
-| **Admin Passwort** | separates Passwort für erweiterte Funktionen (Bearbeiten, Löschen, Dokumente hochladen usw.) |
-| **Einsatzdoku URL** | Wenn Sie das Drohnen-Einsatztagebuch nutzen: Link zu dieser Anwendung. Kann auch später in der Konfiguration ergänzt werden |
-| **Datenbank-Pfad** | Wo die Daten gespeichert werden sollen. Es werden empfohlene Pfade angeboten; ein eigener Pfad ist möglich |
+| **Name der App** | Vollständiger Name, z. B. „Drohnendashboard Feuerwehr Musterstadt“ |
+| **Kurzname** | Steht unter dem App-Symbol, wenn Sie die Anwendung [als App installieren](PWA-installieren), z. B. „DB F Musterstadt“ |
+| **Name der Einheit** | Steht im Menü und auf der Anmeldeseite, z. B. „Drohnengruppe Musterstadt“ |
+| **Logo (optional)** | Erscheint im Menü und auf der Anmeldeseite. JPEG, PNG, GIF, SVG oder WebP, höchstens 2 MB |
+
+### Passwörter
+
+| Feld | Erklärung |
+|------|-----------|
+| **Anmelde-Passwort** | Gemeinsames Passwort für alle Nutzer |
+| **Admin-Passwort** | Schaltet nach der Anmeldung die [Admin-Funktionen](Admin-Login) frei |
+
+### Datenbank
+
+| Feld | Erklärung |
+|------|-----------|
+| **Speicherort** | Vorgeschlagene Pfade für Ihr Betriebssystem oder „Eigener Pfad“ |
+| **Eigener Pfad** | Erscheint nur bei der Auswahl „Eigener Pfad“. Er enthält auch den Dateinamen, z. B. `/var/data/drone-dashboard-database.sqlite` |
+
+### Einsatztagebuch
+
+| Feld | Erklärung |
+|------|-----------|
+| **Adresse (optional)** | Adresse Ihres Drohnen-Einsatztagebuchs. Im Menü erscheint dann der Punkt „Einsatztagebuch“ |
+
+Klicken Sie zum Schluss auf **„App einrichten“**. Die Anwendung legt die Datenbank an und zeigt die [Anmeldeseite](Anmeldung-Login).
 
 ---
 
 ## Tipps zur Einrichtung
 
-- **Datenbank-Pfad**: Speichern Sie die Datenbank idealerweise **außerhalb** des öffentlich zugänglichen Web-Verzeichnisses (z.B. unter `/var/data/` unter Linux). Der Standardpfad `db/` ist weniger sicher.
-- **Admin-Passwort**: Merken Sie sich das Admin-Passwort gut – Sie brauchen es für alle Verwaltungsfunktionen.
-- **Einsatzdoku**: Wenn Sie das Einsatztagebuch parallel nutzen, ist es sinnvoll, denselben Datenbank-Pfad zu verwenden, damit beide Anwendungen auf dieselben Daten zugreifen können.
-
-Nach dem Absenden des Formulars wird die Datenbank eingerichtet. Danach können Sie sich mit dem WebApp-Passwort anmelden.
+- **Datenbank außerhalb des Web-Verzeichnisses**: Am sichersten ist ein Pfad wie `/var/data/` unter Linux oder `C:/data/` unter Windows. Bei `db/` liegt die Datenbank im Ordner der Anwendung. Dort schützt sie unter Apache die mitgelieferte `.htaccess` (mit `AllowOverride All`). Für Nginx und IIS stehen die nötigen Regeln in der [README](https://github.com/denni95112/drohnen-flug-und-dienstbuch#-sicherheit).
+- **Eigene Datenbank für jede App**: Verwenden Sie für das Einsatztagebuch **nicht** dieselbe Datenbankdatei. Beide Apps haben getrennte Datenbanken und tauschen Daten über einen API-Token aus, siehe [Einsatztagebuch verbinden](Admin-Seite#einsatztagebuch-verbinden).
+- **Passwörter aufbewahren**: Vergessene Passwörter lassen sich nur mit Zugriff auf den Server [zurücksetzen](Anmeldung-Login#passwort-auf-dem-server-zurücksetzen), wenn kein Admin mehr angemeldet ist.
 
 ---
+
+## Später ändern
+
+| Angabe | Wo |
+|--------|----|
+| Name der Einheit, Passwörter, Logo | [Verwaltung](Admin-Seite) |
+| Adresse des Einsatztagebuchs | `config/config.php`, Eintrag `external_documentation_url` |
+| Speicherort der Datenbank | `config/config.php`, Eintrag `database_path`. Verschieben Sie auch die Datei selbst |
+| Name der App, Kurzname | `manifest.json`, Einträge `name` und `short_name` |
